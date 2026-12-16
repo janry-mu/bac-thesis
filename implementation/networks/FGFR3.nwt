@@ -1,0 +1,2441 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<sbgn xmlns="http://sbgn.org/libsbgn/0.3">
+  <map id="FGFR3.nwt" language="process description">
+    <extension>
+      <renderInformation 
+        xmlns="http://www.sbml.org/sbml/level3/version1/render/version1" id="renderInformation" program-name="sbgnviz" program-version="6.1.0" background-color="#00000000">
+        <listOfColorDefinitions>
+          <colorDefinition id="color_1" value="#f7f7f77f"/>
+          <colorDefinition id="color_2" value="#555555"/>
+          <colorDefinition id="color_3" value="#92c5deff"/>
+          <colorDefinition id="color_4" value="#fddbc7ff"/>
+          <colorDefinition id="color_5" value="#d1e5f07f"/>
+          <colorDefinition id="color_6" value="#ffffffff"/>
+          <colorDefinition id="color_7" value="#ffffff"/>
+          <colorDefinition id="color_8" value="#f7f7f7ff"/>
+        </listOfColorDefinitions>
+        <listOfBackgroundImages/>
+        <listOfStyles>
+          <style id="nodef7f7f75555553.2514normalnormalHelvetica0000.5" idList="compartmentVertex_70101_1">
+            <g font-size="14" font-family="Helvetica" font-weight="normal" font-style="normal" font-color="#000" stroke="color_2" stroke-width="3.25" fill="color_1" background-opacity="0.5"/>
+          </style>
+          <style id="node92c5de5555551.2511normalnormalHelvetica0001" idList="entityVertex_74686_428 entityVertex_191482_167 entityVertex_167682_100 entityVertex_1295590_298 entityVertex_167224_297 entityVertex_65043_413 entityVertex_170963_164 entityVertex_167679_115 entityVertex_74787_332 entityVertex_162563_212 entityVertex_947860_418 entityVertex_112199_431 entityVertex_74789_322">
+            <g font-size="11" font-family="Helvetica" font-weight="normal" font-style="normal" font-color="#000" stroke="color_2" stroke-width="1.25" fill="color_3" background-opacity="1"/>
+          </style>
+          <style id="nodefddbc75555551.2511normalnormalHelvetica0001" idList="entityVertex_113592_111 entityVertex_179838_96 entityVertex_179856_355 entityVertex_29370_190 entityVertex_179838_358 entityVertex_29372_406 entityVertex_29370_417 entityVertex_29370_357 entityVertex_29370_172 entityVertex_113592_410 entityVertex_113592_356 entityVertex_113592_188 entityVertex_29420_230 entityVertex_29370_113 entityVertex_29438_229 entityVertex_113592_199 entityVertex_113592_416 entityVertex_29370_226 entityVertex_29370_201 entityVertex_113592_223 entityVertex_113592_170 entityVertex_29370_412">
+            <g font-size="11" font-family="Helvetica" font-weight="normal" font-style="normal" font-color="#000" stroke="color_2" stroke-width="1.25" fill="color_4" background-opacity="1"/>
+          </style>
+          <style id="noded1e5f05555551.2511normalnormalHelvetica0000.5" idList="entityVertex_179849_321 entityVertex_1295605_404 entityVertex_934598_411 entityVertex_934572_443 entityVertex_5654308_219 entityVertex_5654312_225 entityVertex_5654199_328 entityVertex_5654195_333 entityVertex_5654203_325 entityVertex_5654297_168 entityVertex_5654196_171 entityVertex_5654226_101 entityVertex_5654198_327 entityVertex_5654180_165 entityVertex_5654307_391 entityVertex_934576_433 entityVertex_5654300_193 entityVertex_5654310_224 entityVertex_179864_323 entityVertex_5654156_112 entityVertex_109797_218 entityVertex_934578_414 entityVertex_109783_231 entityVertex_1295587_295 entityVertex_1370875_446 entityVertex_934550_408 entityVertex_5654314_196 entityVertex_5654197_343 entityVertex_5654303_175 entityVertex_934544_432 entityVertex_5654316_310 entityVertex_109796_228 entityVertex_1295593_405 entityVertex_1295625_429 entityVertex_182964_390 entityVertex_5654362_394 entityVertex_1295598_294 entityVertex_5654301_200">
+            <g font-size="11" font-family="Helvetica" font-weight="normal" font-style="normal" font-color="#000" stroke="color_2" stroke-width="1.25" fill="color_5" background-opacity="0.5"/>
+          </style>
+          <style id="nodeffffff5555551.251" idList="reactionVertex_5654565_198 reactionVertex_5654709_362 reactionVertex_934604_442 reactionVertex_1295599_407 reactionVertex_5654640_331 reactionVertex_5654633_211 reactionVertex_5654413_227 reactionVertex_5654625_191 reactionVertex_5654634_194 reactionVertex_5654646_309 reactionVertex_8941628_667 reactionVertex_5654730_389 reactionVertex_5654623_166 reactionVertex_1295621_445 reactionVertex_5654647_311 reactionVertex_5654705_354 reactionVertex_1549564_447 reactionVertex_177931_320 reactionVertex_5654409_163 reactionVertex_1295634_293 reactionVertex_5654148_114 reactionVertex_5654631_222 reactionVertex_5654408_169 reactionVertex_5654679_392 reactionVertex_1295604_296 reactionVertex_1295632_403 reactionVertex_5654637_324 reactionVertex_5654224_95 reactionVertex_5654643_342 reactionVertex_1295609_409 reactionVertex_934559_415 reactionVertex_5654416_217 reactionVertex_1295622_430 reactionVertex_5654641_326 reactionVertex_1295613_427 reactionVertex_5654628_173 reactionVertex_5654222_110 nwtN_7a211576-608a-4c49-a693-901397bf834f nwtN_2d6d1565-c51b-4c56-8d3d-cf5954dd8088 nwtN_4ca9906c-3dc1-4fa1-acbf-1650b122bea5">
+            <g stroke="color_2" stroke-width="1.25" fill="color_6" background-opacity="1"/>
+          </style>
+          <style id="infoboxffffff55555519normalnormalArial0f0f0frectangle" idList="entityVertex_1295633_1_mt entityVertex_1295630_2_mt entityVertex_167675_4_mt entityVertex_191478_5_mt entityVertex_191469_6_mt entityVertex_213441_7_mt entityVertex_947828_8_mt entityVertex_947839_9_mt entityVertex_947849_10_mt entityVertex_947827_11_mt">
+            <g font-size="9" font-family="Arial" font-weight="normal" font-style="normal" font-color="#0f0f0f" stroke="color_2" stroke-width="1" fill="color_7"/>
+          </style>
+          <style id="nodef7f7f75555551.2511normalnormalHelvetica0001" idList="entityVertex_113595_393 entityVertex_5654146_97 entityVertex_1169480_192 entityVertex_1268261_202 entityVertex_113595_444">
+            <g font-size="11" font-family="Helvetica" font-weight="normal" font-style="normal" font-color="#000" stroke="color_2" stroke-width="1.25" fill="color_8" background-opacity="1"/>
+          </style>
+          <style id="edge5555551.25" idList="arc_394_output_392 arc_165_input_198 arc_101_input_110 arc_325_output_324 arc_410_input_409 arc_201_output_198 arc_432_output_430 arc_433_catalyst_442 arc_230_output_667 arc_355_input_362 arc_219_output_217 arc_411_input_430 arc_200_inhibitor_169 arc_193_input_194 arc_404_input_403 nwtE_f954715f-8892-4f21-8799-7b9b54c3fc27 arc_218_input_309 arc_202_catalyst_198 arc_196_output_194 arc_325_input_331 arc_433_input_442 arc_332_input_342 arc_428_output_447 nwtE_94b67778-feff-4586-bf72-4da81c5e6512 arc_229_input_311 arc_101_output_95 arc_310_catalyst_311 arc_431_input_430 arc_96_input_95 arc_112_input_114 arc_193_output_191 arc_230_output_227 arc_411_output_447 arc_328_input_342 arc_199_input_198 arc_212_catalyst_447 arc_323_output_320 arc_408_output_407 arc_231_output_311 arc_413_catalyst_409 arc_357_output_354 arc_165_input_169 arc_294_input_293 arc_327_input_389 arc_224_input_222 arc_357_output_362 arc_444_input_442 arc_414_inhibitor_409 arc_356_input_354 arc_358_output_354 arc_97_input_163 arc_408_input_409 arc_218_input_217 arc_428_input_427 arc_332_input_331 arc_411_output_409 arc_170_input_169 arc_170_input_173 arc_112_output_110 arc_391_output_389 arc_223_input_222 arc_295_input_296 arc_229_input_227 arc_200_output_198 arc_418_catalyst_415 arc_443_output_442 arc_224_output_211 arc_225_activator_667 arc_165_catalyst_169 arc_175_output_173 arc_446_output_445 arc_405_input_407 arc_404_catalyst_403 arc_219_catalyst_227 arc_97_input_191 arc_164_input_163 arc_297_output_296 arc_408_input_415 arc_167_input_166 arc_295_output_293 arc_172_output_173 arc_393_input_392 arc_202_activator_293 arc_390_input_389 arc_433_output_430 arc_228_input_311 arc_192_input_191 arc_224_catalyst_222 arc_412_output_409 arc_328_output_326 arc_414_output_415 arc_323_input_326 arc_443_input_445 arc_188_input_194 arc_429_output_427 arc_358_output_362 arc_172_output_169 arc_310_output_309 arc_171_output_169 arc_196_input_309 arc_327_input_326 arc_228_input_667 arc_322_input_320 arc_429_input_447 arc_231_output_227 arc_343_catalyst_362 arc_431_output_445 arc_193_catalyst_194 arc_411_input_427 arc_231_output_667 arc_101_catalyst_110 arc_416_input_415 arc_168_output_166 arc_405_output_403 arc_226_output_222 arc_356_input_362 arc_391_input_392 arc_97_input_166 arc_343_output_342 arc_391_catalyst_392 arc_417_output_415 arc_225_output_222 arc_171_input_324 arc_228_input_227 arc_333_output_331 arc_165_output_163 arc_100_input_95 arc_113_output_110 arc_298_output_296 arc_355_input_354 arc_323_input_324 arc_115_output_114 arc_406_output_403 arc_321_input_320 arc_230_output_311 arc_168_input_173 arc_190_output_194 arc_333_catalyst_354 arc_111_input_110 arc_168_catalyst_173 arc_97_output_114 arc_212_input_211 arc_97_input_95 arc_229_input_667 nwtE_5b5cbe58-ac44-4954-875f-c3f300a07c6a nwtE_343c9675-e080-4080-9122-7a630f707680 nwtE_8e934b54-d1c3-4097-8caa-c4e1b9f4734c nwtE_e451bf1b-02e9-43c1-afe0-8cf40f323e21 nwtE_28154a1d-0e84-4ebc-bfcd-00d2b255fcd2 nwtE_8834ba69-82cb-4388-93dd-a98bf1bcaaae nwtE_5e9fb2c6-f7c0-4c27-a06b-894334201b66">
+            <g stroke="color_2" stroke-width="1.25"/>
+          </style>
+        </listOfStyles>
+      </renderInformation>
+      <nwt:mapProperties 
+        xmlns:nwt="https://newteditor.org/">
+        <compoundPadding>0</compoundPadding>
+        <extraCompartmentPadding>14</extraCompartmentPadding>
+        <extraComplexPadding>10</extraComplexPadding>
+        <arrowScale>1.25</arrowScale>
+        <showComplexName>true</showComplexName>
+        <dynamicLabelSize>regular</dynamicLabelSize>
+        <inferNestingOnLoad>true</inferNestingOnLoad>
+        <fitLabelsToNodes>true</fitLabelsToNodes>
+        <fitLabelsToInfoboxes>false</fitLabelsToInfoboxes>
+        <recalculateLayoutOnComplexityManagement>true</recalculateLayoutOnComplexityManagement>
+        <rearrangeOnComplexityManagement>true</rearrangeOnComplexityManagement>
+        <animateOnDrawingChanges>true</animateOnDrawingChanges>
+        <adjustNodeLabelFontSizeAutomatically>false</adjustNodeLabelFontSizeAutomatically>
+        <enablePorts>true</enablePorts>
+        <enableSIFTopologyGrouping>false</enableSIFTopologyGrouping>
+        <allowCompoundNodeResize>true</allowCompoundNodeResize>
+        <mapColorScheme>opposed_red_blue</mapColorScheme>
+        <mapColorSchemeStyle>solid</mapColorSchemeStyle>
+        <mapName>Pathway #sbgn-network-container-0</mapName>
+        <mapDescription/>
+        <highlightColor>#0B9BCD</highlightColor>
+        <extraHighlightThickness>2</extraHighlightThickness>
+        <mapPD2AFConverted>false</mapPD2AFConverted>
+      </nwt:mapProperties>
+    </extension>
+    <glyph id="compartmentVertex_70101_1" class="compartment">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>4638.250000000008</w>
+          <h>1465.875</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="cytosol"/>
+      <bbox x="-218.37814763253937" y="138.22503272349627" w="4666.250000000008" h="1493.875"/>
+    </glyph>
+    <glyph id="entityVertex_74686_428" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="GRB2-1"/>
+      <bbox x="4058.246852367469" y="1119.4750327234965" w="77" h="31"/>
+    </glyph>
+    <glyph id="entityVertex_113592_111" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="93.24685236746063" y="304.47503272349616" w="57" h="30"/>
+    </glyph>
+    <glyph id="entityVertex_179849_321" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>83</w>
+          <h>31</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="GRB2:GAB1"/>
+      <bbox x="2602.246852367462" y="679.4750327234962" w="83" h="31"/>
+    </glyph>
+    <glyph id="reactionVertex_5654565_198" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated ERK1/2 threonine-phosphorylates FGFR3-associated FRS2"/>
+      <bbox x="1237.2468523674606" y="469.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654565.1" x="1233.2468523674606" y="475.47503272349616"/>
+      <port id="reactionVertex_5654565.2" x="1253.2468523674606" y="475.47503272349616"/>
+    </glyph>
+    <glyph id="reactionVertex_5654709_362" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="FGFR3- and PTPN11-associated PI3K phosphorylates PIP2 to PIP3"/>
+      <bbox x="3466.2468523674625" y="511.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654709.1" x="3462.2468523674625" y="517.4750327234962"/>
+      <port id="reactionVertex_5654709.2" x="3482.2468523674625" y="517.4750327234962"/>
+    </glyph>
+    <glyph id="entityVertex_1295605_404" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>86</w>
+          <h>67</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="PPA2A (A:C):S112/S115 p-SPRY2"/>
+      <bbox x="4069.246852367469" y="590.4750327234962" w="86" h="67"/>
+    </glyph>
+    <glyph id="entityVertex_191482_167" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="FRS3"/>
+      <bbox x="571.2468523674606" y="180.47503272349616" w="62" h="27"/>
+    </glyph>
+    <glyph id="entityVertex_167682_100" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="PLCG1"/>
+      <bbox x="276.24685236746063" y="317.47503272349616" w="70" h="29"/>
+    </glyph>
+    <glyph id="entityVertex_179838_96" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="PI(3,4,5)P3"/>
+      <bbox x="375.24685236746063" y="292.47503272349616" w="75" h="41"/>
+    </glyph>
+    <glyph id="reactionVertex_934604_442" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Phosphorylated SPRY2 is ubiquitinated by CBL"/>
+      <bbox x="4327.246852367469" y="1504.4750327234963" w="12" h="12"/>
+      <port id="reactionVertex_934604.1" x="4333.246852367469" y="1520.4750327234963"/>
+      <port id="reactionVertex_934604.2" x="4333.246852367469" y="1500.4750327234963"/>
+    </glyph>
+    <glyph id="reactionVertex_1295599_407" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="SPRY2 translocates to the plasma membrane"/>
+      <bbox x="4229.246852367469" y="790.4750327234962" w="12" h="12"/>
+      <port id="reactionVertex_1295599.1" x="4225.246852367469" y="796.4750327234962"/>
+      <port id="reactionVertex_1295599.2" x="4245.246852367469" y="796.4750327234962"/>
+    </glyph>
+    <glyph id="entityVertex_1295590_298" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="p-S110,S120-SPRY2"/>
+      <bbox x="2536.2468523674606" y="973.4750327234962" w="112" h="36"/>
+      <glyph id="entityVertex_1295633_1_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="2541.2468523674606" y="965.4750327234962" w="11" h="16"/>
+      </glyph>
+      <glyph id="entityVertex_1295630_2_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="2541.2468523674606" y="1001.4750327234962" w="11" h="16"/>
+      </glyph>
+    </glyph>
+    <glyph id="entityVertex_934598_411" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>95</w>
+          <h>55</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="PP2A(A:C):Y55/Y227-pSPRY2"/>
+      <bbox x="4310.246852367469" y="1065.475032723496" w="95" h="55"/>
+    </glyph>
+    <glyph id="entityVertex_167224_297" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="BRAF"/>
+      <bbox x="2549.2468523674606" y="896.4750327234962" w="67" h="22"/>
+    </glyph>
+    <glyph id="entityVertex_934572_443" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>107</w>
+          <h>47</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Ub:Y55/Y227-pSPRY2:CBL"/>
+      <bbox x="4291.246852367469" y="1567.4750327234963" w="107" h="47"/>
+    </glyph>
+    <glyph id="entityVertex_179856_355" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="PI(4,5)P2"/>
+      <bbox x="3303.246852367461" y="447.47503272349616" w="73" h="30"/>
+    </glyph>
+    <glyph id="entityVertex_113595_393" class="unspecified entity" compartmentRef="compartmentVertex_70101_1">
+      <label text="Ub"/>
+      <bbox x="4047.2468523674684" y="528.4750327234962" w="48" h="21"/>
+    </glyph>
+    <glyph id="entityVertex_29370_190" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="961.2468523674606" y="532.4750327234962" w="57" h="30"/>
+    </glyph>
+    <glyph id="reactionVertex_5654640_331" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-FRS2:GRB2:GAB1:PI3KR1 binds PIK3CA"/>
+      <bbox x="3049.246852367462" y="261.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654640.1" x="3045.9133523674623" y="266.47503272349616"/>
+      <port id="reactionVertex_5654640.2" x="3062.5803523674617" y="266.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_65043_413" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="SRC-1"/>
+      <bbox x="3969.246852367468" y="966.4750327234962" w="56" h="25"/>
+    </glyph>
+    <glyph id="entityVertex_5654308_219" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>133</w>
+          <h>60</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS:GRB2:SOS1"/>
+      <bbox x="1802.2468523674606" y="314.47503272349616" w="133" h="60"/>
+    </glyph>
+    <glyph id="reactionVertex_5654633_211" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-FRS bind to PPTN11"/>
+      <bbox x="2056.2468523674606" y="280.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654633.1" x="2052.913552367461" y="285.47503272349616"/>
+      <port id="reactionVertex_5654633.2" x="2069.5801523674604" y="285.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_179838_358" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="PI(3,4,5)P3"/>
+      <bbox x="3526.246852367464" y="384.47503272349616" w="82" h="42"/>
+    </glyph>
+    <glyph id="entityVertex_5654312_225" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>97</w>
+          <h>56</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS:p-PTPN11"/>
+      <bbox x="2413.2468523674606" y="266.47503272349616" w="97" h="56"/>
+    </glyph>
+    <glyph id="entityVertex_5654199_328" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>129</w>
+          <h>50</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS2:p-PTPN11:GRB2:GAB1:PIK3R1"/>
+      <bbox x="2821.2468523674615" y="416.47503272349616" w="129" h="50"/>
+    </glyph>
+    <glyph id="entityVertex_29372_406" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="Pi"/>
+      <bbox x="4160.246852367469" y="744.4750327234962" w="46" h="29"/>
+    </glyph>
+    <glyph id="reactionVertex_5654413_227" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-FRS2:GRB2:SOS1 activates RAS nucleotide exchange"/>
+      <bbox x="1841.2468523674606" y="675.4750327234962" w="12" h="12"/>
+      <port id="reactionVertex_5654413.1" x="1837.2468523674606" y="681.4750327234962"/>
+      <port id="reactionVertex_5654413.2" x="1857.2468523674606" y="681.4750327234962"/>
+    </glyph>
+    <glyph id="entityVertex_5654195_333" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>138</w>
+          <h>63</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS2:GRB2:GAB1:PI3K"/>
+      <bbox x="3148.246852367462" y="243.47503272349616" w="138" h="63"/>
+    </glyph>
+    <glyph id="entityVertex_5654203_325" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>140</w>
+          <h>65</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS2:GRB2:GAB1:PIK3R1"/>
+      <bbox x="2807.2468523674615" y="268.47503272349616" w="140" h="65"/>
+    </glyph>
+    <glyph id="entityVertex_5654297_168" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>114</w>
+          <h>43</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:FRS3"/>
+      <bbox x="779.2468523674606" y="180.47503272349616" w="114" h="43"/>
+    </glyph>
+    <glyph id="entityVertex_5654196_171" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>178.88854757380926</w>
+          <h>62</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS2"/>
+      <bbox x="1178.2468523674636" y="296.47503272349616" w="178.88854757380926" h="62"/>
+    </glyph>
+    <glyph id="reactionVertex_5654625_191" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 binds SHC1"/>
+      <bbox x="702.2468523674606" y="476.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654625.1" x="698.9135523674609" y="481.47503272349616"/>
+      <port id="reactionVertex_5654625.2" x="715.5801523674604" y="481.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_5654226_101" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>113</w>
+          <h>46</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="activated FGFR3:PLCG1"/>
+      <bbox x="122.24685236746063" y="359.47503272349616" w="113" h="46"/>
+    </glyph>
+    <glyph id="entityVertex_5654146_97" class="unspecified entity" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3"/>
+      <bbox x="453.24685236746063" y="348.47503272349616" w="128" h="60"/>
+    </glyph>
+    <glyph id="reactionVertex_5654634_194" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 phosphorylates SHC1"/>
+      <bbox x="926.2468523674606" y="464.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654634.1" x="922.2468523674606" y="470.47503272349616"/>
+      <port id="reactionVertex_5654634.2" x="942.2468523674606" y="470.47503272349616"/>
+    </glyph>
+    <glyph id="reactionVertex_5654646_309" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-SHC1 binds GRB2:SOS1"/>
+      <bbox x="1705.2468523674606" y="576.4750327234962" w="10" h="10"/>
+      <port id="reactionVertex_5654646.1" x="1701.9135523674609" y="581.4750327234962"/>
+      <port id="reactionVertex_5654646.2" x="1710.2468523674606" y="573.1417327234964"/>
+    </glyph>
+    <glyph id="entityVertex_5654198_327" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>118</w>
+          <h>36</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS2:p-PTPN11"/>
+      <bbox x="2434.2468523674606" y="430.47503272349616" w="118" h="36"/>
+    </glyph>
+    <glyph id="entityVertex_29370_417" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="4380.246852367469" y="924.4750327234962" w="52" h="28"/>
+    </glyph>
+    <glyph id="entityVertex_170963_164" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="FRS2"/>
+      <bbox x="626.2468523674606" y="427.47503272349616" w="55" h="24"/>
+    </glyph>
+    <glyph id="entityVertex_29370_357" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="3540.246852367464" y="541.4750327234962" w="43" h="30"/>
+    </glyph>
+    <glyph id="entityVertex_1169480_192" class="unspecified entity" compartmentRef="compartmentVertex_70101_1">
+      <label text="SHC1-2,SHC1-3"/>
+      <bbox x="595.2468523674606" y="545.4750327234962" w="71" h="38"/>
+    </glyph>
+    <glyph id="entityVertex_29370_172" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="1083.2468523674606" y="239.47503272349616" w="53" h="28"/>
+    </glyph>
+    <glyph id="entityVertex_5654180_165" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>130</w>
+          <h>59</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:FRS2"/>
+      <bbox x="763.2468523674606" y="303.47503272349616" w="130" h="59"/>
+    </glyph>
+    <glyph id="entityVertex_167679_115" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="p-4Y-PLCG1"/>
+      <bbox x="-182.75314763253937" y="162.47503272349616" w="84" h="41"/>
+      <glyph id="entityVertex_167675_4_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="-177.75314763253937" y="154.47503272349616" w="11" h="16"/>
+      </glyph>
+      <glyph id="entityVertex_191478_5_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="-177.75314763253937" y="195.47503272349616" w="11" h="16"/>
+      </glyph>
+      <glyph id="entityVertex_191469_6_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="-161.75314763253937" y="154.47503272349616" w="11" h="16"/>
+      </glyph>
+      <glyph id="entityVertex_213441_7_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="-161.75314763253937" y="195.47503272349616" w="11" h="16"/>
+      </glyph>
+    </glyph>
+    <glyph id="entityVertex_5654307_391" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>118</w>
+          <h>70</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS2:p-PTPN11:p-CBL:GRB2"/>
+      <bbox x="4003.2468523674684" y="307.47503272349616" w="118" h="70"/>
+    </glyph>
+    <glyph id="reactionVertex_8941628_667" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-FRS:p-PTPN11 activates RAS nucleotide exchange"/>
+      <bbox x="1917.2468523674606" y="609.4750327234962" w="12" h="12"/>
+      <port id="reactionVertex_8941628.1" x="1913.2468523674606" y="615.4750327234962"/>
+      <port id="reactionVertex_8941628.2" x="1933.2468523674606" y="615.4750327234962"/>
+    </glyph>
+    <glyph id="reactionVertex_5654730_389" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="p-CBL:GRB2 binds p-FRS2:activated FGFR3"/>
+      <bbox x="3928.2468523674665" y="343.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654730.1" x="3924.913352367467" y="348.47503272349616"/>
+      <port id="reactionVertex_5654730.2" x="3941.5803523674663" y="348.47503272349616"/>
+    </glyph>
+    <glyph id="reactionVertex_5654623_166" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 binds FRS3"/>
+      <bbox x="716.2468523674606" y="195.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654623.1" x="721.2468523674606" y="207.47503272349616"/>
+      <port id="reactionVertex_5654623.2" x="728.2468523674606" y="200.47503272349616"/>
+    </glyph>
+    <glyph id="reactionVertex_1295621_445" class="dissociation" compartmentRef="compartmentVertex_70101_1">
+      <label text="CBL dissociates from ubiquitinated p-SPRY2"/>
+      <bbox x="4181.246852367469" y="1585.4750327234963" w="10" h="10"/>
+      <port id="reactionVertex_1295621.1" x="4177.913352367469" y="1590.4750327234963"/>
+      <port id="reactionVertex_1295621.2" x="4194.580352367469" y="1590.4750327234963"/>
+    </glyph>
+    <glyph id="entityVertex_113592_410" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="3903.2468523674665" y="810.4750327234962" w="58" h="30"/>
+    </glyph>
+    <glyph id="reactionVertex_5654647_311" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-SHC1:GRB2:SOS1 activates RAS nucleotide exchange"/>
+      <bbox x="1835.2468523674606" y="646.4750327234962" w="12" h="12"/>
+      <port id="reactionVertex_5654647.1" x="1831.2468523674606" y="652.4750327234962"/>
+      <port id="reactionVertex_5654647.2" x="1851.2468523674606" y="652.4750327234962"/>
+    </glyph>
+    <glyph id="entityVertex_934576_433" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>97</w>
+          <h>46</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Y55/Y227-pSPRY2:CBL"/>
+      <bbox x="4275.246852367469" y="1427.4750327234963" w="97" h="46"/>
+    </glyph>
+    <glyph id="entityVertex_5654300_193" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>104</w>
+          <h>45</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:SHC1"/>
+      <bbox x="769.2468523674606" y="451.47503272349616" w="104" h="45"/>
+    </glyph>
+    <glyph id="reactionVertex_5654705_354" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="FGFR3-associated PI3K phosphorylates PIP2 to PIP3"/>
+      <bbox x="3456.2468523674625" y="455.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654705.1" x="3452.2468523674625" y="461.47503272349616"/>
+      <port id="reactionVertex_5654705.2" x="3472.2468523674625" y="461.47503272349616"/>
+    </glyph>
+    <glyph id="reactionVertex_1549564_447" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="PPTN11 dephosphorylates SPRY2"/>
+      <bbox x="4272.246852367469" y="1177.4750327234972" w="11.999999999999998" h="11.999999999999998"/>
+      <port id="reactionVertex_1549564.1" x="4278.246852367469" y="1191.8750327234973"/>
+      <port id="reactionVertex_1549564.2" x="4278.246852367469" y="1175.075032723497"/>
+    </glyph>
+    <glyph id="reactionVertex_177931_320" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Binding of PIK3 regulatory alpha subunit to GRB2:GAB1"/>
+      <bbox x="2684.246852367461" y="583.4750327234962" w="10" h="10"/>
+      <port id="reactionVertex_177931.1" x="2689.246852367461" y="596.8083327234962"/>
+      <port id="reactionVertex_177931.2" x="2689.246852367461" y="580.1417327234961"/>
+    </glyph>
+    <glyph id="reactionVertex_5654409_163" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 binds FRS2"/>
+      <bbox x="698.2468523674606" y="325.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654409.1" x="703.2468523674606" y="337.47503272349616"/>
+      <port id="reactionVertex_5654409.2" x="710.2468523674606" y="330.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_113592_356" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="3334.246852367461" y="528.4750327234962" w="43" h="30"/>
+    </glyph>
+    <glyph id="entityVertex_5654310_224" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>113</w>
+          <h>48</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS:PTPN11"/>
+      <bbox x="2099.2468523674606" y="268.47503272349616" w="113" h="48"/>
+    </glyph>
+    <glyph id="entityVertex_113592_188" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="848.2468523674606" y="535.4750327234962" w="57" h="30"/>
+    </glyph>
+    <glyph id="entityVertex_74787_332" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="PIK3CA"/>
+      <bbox x="2982.246852367462" y="553.4750327234962" w="85" h="41"/>
+    </glyph>
+    <glyph id="entityVertex_29420_230" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="GDP"/>
+      <bbox x="1898.2468523674606" y="708.4750327234962" w="58" h="27"/>
+    </glyph>
+    <glyph id="reactionVertex_1295634_293" class="omitted process" compartmentRef="compartmentVertex_70101_1">
+      <label text="SPRY2 is serine phosphorylated in response to MAPK activation"/>
+      <bbox x="2232.2468523674606" y="907.4750327234962" w="12" h="12"/>
+      <port id="reactionVertex_1295634.1" x="2228.2468523674606" y="913.4750327234962"/>
+      <port id="reactionVertex_1295634.2" x="2248.2468523674606" y="913.4750327234962"/>
+    </glyph>
+    <glyph id="reactionVertex_5654148_114" class="dissociation" compartmentRef="compartmentVertex_70101_1">
+      <label text="p-4Y-PLCG1 dissociates from activated FGFR3"/>
+      <bbox x="-156.75314763253937" y="313.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654148.1" x="-151.75314763253937" y="326.80836272349615"/>
+      <port id="reactionVertex_5654148.2" x="-151.75314763253937" y="310.14170272349617"/>
+    </glyph>
+    <glyph id="entityVertex_179864_323" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>99</w>
+          <h>35</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="GRB2:GAB1:PIK3R1"/>
+      <bbox x="2642.246852367461" y="507.47503272349616" w="99" h="35"/>
+    </glyph>
+    <glyph id="entityVertex_29370_113" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="5.246852367460633" y="315.47503272349616" w="56" h="26"/>
+    </glyph>
+    <glyph id="entityVertex_29438_229" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="GTP"/>
+      <bbox x="1719.2468523674606" y="702.4750327234962" w="56" h="24"/>
+    </glyph>
+    <glyph id="reactionVertex_5654631_222" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 phosphorylates PPTN11"/>
+      <bbox x="2264.2468523674606" y="285.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654631.1" x="2260.2468523674606" y="291.47503272349616"/>
+      <port id="reactionVertex_5654631.2" x="2280.2468523674606" y="291.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_113592_199" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="1177.2468523674606" y="516.4750327234962" w="59" h="26"/>
+    </glyph>
+    <glyph id="reactionVertex_5654408_169" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 phosphorylates FRS2"/>
+      <bbox x="999.2468523674606" y="312.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654408.1" x="995.2468523674606" y="318.47503272349616"/>
+      <port id="reactionVertex_5654408.2" x="1015.2468523674606" y="318.47503272349616"/>
+    </glyph>
+    <glyph id="reactionVertex_5654679_392" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="CBL ubiquitinates FRS2 and FGFR3"/>
+      <bbox x="4169.246852367469" y="336.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654679.1" x="4165.246852367469" y="342.47503272349616"/>
+      <port id="reactionVertex_5654679.2" x="4185.246852367469" y="342.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_5654156_112" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>113</w>
+          <h>47</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="activated FGFR3:p-4Y-PLCG1"/>
+      <bbox x="-202.75314763253937" y="381.47503272349616" w="113" h="47"/>
+    </glyph>
+    <glyph id="entityVertex_162563_212" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="PTPN11"/>
+      <bbox x="1939.2468523674606" y="511.47503272349616" w="76" h="29"/>
+    </glyph>
+    <glyph id="entityVertex_113592_416" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="4376.246852367469" y="835.4750327234962" w="55" h="27"/>
+    </glyph>
+    <glyph id="entityVertex_29370_226" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="2292.2468523674606" y="329.47503272349616" w="52" h="35"/>
+    </glyph>
+    <glyph id="entityVertex_109797_218" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>105</w>
+          <h>28</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="GRB2-1:SOS1"/>
+      <bbox x="1428.2468523674606" y="516.4750327234962" w="105" h="28"/>
+    </glyph>
+    <glyph id="reactionVertex_1295604_296" class="dissociation" compartmentRef="compartmentVertex_70101_1">
+      <label text="B-RAF dissociates from S110/S120 p-SPRY2"/>
+      <bbox x="2440.2468523674606" y="906.4750327234962" w="10" h="10"/>
+      <port id="reactionVertex_1295604.1" x="2436.913552367461" y="911.4750327234962"/>
+      <port id="reactionVertex_1295604.2" x="2453.5801523674604" y="911.4750327234962"/>
+    </glyph>
+    <glyph id="entityVertex_934578_414" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>102</w>
+          <h>58</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="PP2A(A:C):S112/S121-pSPRY2"/>
+      <bbox x="4307.246852367469" y="970.4750327234962" w="102" h="58"/>
+    </glyph>
+    <glyph id="entityVertex_109783_231" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>80</w>
+          <h>32</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="p21 RAS:GTP"/>
+      <bbox x="2007.2468523674606" y="608.4750327234962" w="80" h="32"/>
+    </glyph>
+    <glyph id="reactionVertex_1295632_403" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="PPA2A dephosphorylates SPRY2"/>
+      <bbox x="4113.246852367469" y="703.4750327234962" w="12" h="12"/>
+      <port id="reactionVertex_1295632.1" x="4119.246852367469" y="719.4750327234962"/>
+      <port id="reactionVertex_1295632.2" x="4119.246852367469" y="699.4750327234962"/>
+    </glyph>
+    <glyph id="entityVertex_947860_418" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="p-T250,T255,T385,S437-MKNK1"/>
+      <bbox x="4135.246852367469" y="871.4750327234962" w="100" h="60"/>
+      <glyph id="entityVertex_947828_8_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="4140.246852367469" y="863.4750327234962" w="11" h="16"/>
+      </glyph>
+      <glyph id="entityVertex_947839_9_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="4140.246852367469" y="923.4750327234962" w="11" h="16"/>
+      </glyph>
+      <glyph id="entityVertex_947849_10_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="4156.246852367469" y="863.4750327234962" w="11" h="16"/>
+      </glyph>
+      <glyph id="entityVertex_947827_11_mt" class="unit of information">
+        <label text="P"/>
+        <bbox x="4156.246852367469" y="923.4750327234962" w="11" h="16"/>
+      </glyph>
+    </glyph>
+    <glyph id="reactionVertex_5654637_324" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-FRS2 binds GRB2:GAB1:PIK3R1"/>
+      <bbox x="2737.246852367461" y="204.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654637.1" x="2733.9133523674614" y="209.47503272349616"/>
+      <port id="reactionVertex_5654637.2" x="2742.246852367461" y="217.8085327234959"/>
+    </glyph>
+    <glyph id="entityVertex_1295587_295" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>122</w>
+          <h>36</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="S110/S120 p-SPRY2:B-RAF"/>
+      <bbox x="2292.2468523674606" y="896.4750327234962" w="122" h="36"/>
+    </glyph>
+    <glyph id="reactionVertex_5654224_95" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 binds PLCG1"/>
+      <bbox x="302.24685236746063" y="373.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654224.1" x="298.91345236746065" y="378.47503272349616"/>
+      <port id="reactionVertex_5654224.2" x="315.5802523674606" y="378.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_1370875_446" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>107</w>
+          <h>45</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Ub-(Y55/Y227)p-SPRY2"/>
+      <bbox x="4003.2468523674684" y="1571.4750327234963" w="107" h="45"/>
+    </glyph>
+    <glyph id="entityVertex_29370_201" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="1300.2468523674606" y="514.4750327234962" w="61" h="25"/>
+    </glyph>
+    <glyph id="reactionVertex_5654643_342" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-FRS2:p-PPTN11:GRB2:GAB1:PIK3R1 binds PIK3CA"/>
+      <bbox x="3091.246852367462" y="377.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654643.1" x="3087.9133523674623" y="382.47503272349616"/>
+      <port id="reactionVertex_5654643.2" x="3104.5803523674617" y="382.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_934550_408" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>89</w>
+          <h>37</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="PP2A(A:C):SPRY2"/>
+      <bbox x="4308.246852367469" y="777.4750327234962" w="89" h="37"/>
+    </glyph>
+    <glyph id="entityVertex_5654314_196" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>116</w>
+          <h>39</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:pY-SHC1"/>
+      <bbox x="997.2468523674606" y="450.47503272349616" w="116" h="39"/>
+    </glyph>
+    <glyph id="entityVertex_5654197_343" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>116</w>
+          <h>74</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS2:p-PTPN11:GRB2:GAB1:PI3K"/>
+      <bbox x="3146.246852367462" y="343.47503272349616" w="116" h="74"/>
+    </glyph>
+    <glyph id="entityVertex_1268261_202" class="unspecified entity" compartmentRef="compartmentVertex_70101_1">
+      <label text="p-T,Y MAPK dimers"/>
+      <bbox x="1993.2468523674606" y="983.4750327234962" w="150" h="22"/>
+    </glyph>
+    <glyph id="entityVertex_113592_223" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="2160.2468523674606" y="339.47503272349616" w="55" h="29"/>
+    </glyph>
+    <glyph id="entityVertex_5654303_175" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>184.69626313429825</w>
+          <h>52.562749169633314</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-FRS3"/>
+      <bbox x="1193.8353394839999" y="173.2558042795451" w="184.69626313429825" h="52.562749169633314"/>
+    </glyph>
+    <glyph id="entityVertex_934544_432" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>96</w>
+          <h>26</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="PP2A (A:C)"/>
+      <bbox x="4145.246852367469" y="1427.4750327234967" w="96" h="26"/>
+    </glyph>
+    <glyph id="reactionVertex_1295609_409" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="SRC phosphorylates SPRY2 on Y55 and Y227"/>
+      <bbox x="4106.246852367469" y="988.4750327234962" w="11.999999999999998" h="11.999999999999998"/>
+      <port id="reactionVertex_1295609.1" x="4112.246852367469" y="986.0750327234962"/>
+      <port id="reactionVertex_1295609.2" x="4112.246852367469" y="1002.8750327234961"/>
+    </glyph>
+    <glyph id="entityVertex_5654316_310" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>111</w>
+          <h>51</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:pY-SHC1:GRB2:SOS1"/>
+      <bbox x="1749.2468523674606" y="424.47503272349616" w="111" h="51"/>
+    </glyph>
+    <glyph id="reactionVertex_934559_415" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="SPRY2 is phosphorylated by phosphorylated MNK1"/>
+      <bbox x="4350.246852367469" y="867.4750327234962" w="12" h="12"/>
+      <port id="reactionVertex_934559.1" x="4356.246852367469" y="883.4750327234962"/>
+      <port id="reactionVertex_934559.2" x="4356.246852367469" y="863.4750327234962"/>
+    </glyph>
+    <glyph id="entityVertex_109796_228" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>78</w>
+          <h>32</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="p21 RAS:GDP"/>
+      <bbox x="1688.2468523674606" y="622.4750327234962" w="78" h="32"/>
+    </glyph>
+    <glyph id="entityVertex_1295593_405" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>102</w>
+          <h>40</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="PPA2A(A:C):SPRY2"/>
+      <bbox x="4070.246852367469" y="777.4750327234962" w="102" h="40"/>
+    </glyph>
+    <glyph id="entityVertex_113592_170" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ATP"/>
+      <bbox x="896.2468523674606" y="250.47503272349616" w="50" h="29"/>
+    </glyph>
+    <glyph id="reactionVertex_5654416_217" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:pFRS binds GRB2:SOS1"/>
+      <bbox x="1612.2468523674606" y="352.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654416.1" x="1608.9135523674609" y="357.47503272349616"/>
+      <port id="reactionVertex_5654416.2" x="1617.2468523674606" y="349.1417327234964"/>
+    </glyph>
+    <glyph id="entityVertex_112199_431" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="CBL"/>
+      <bbox x="4175.246852367469" y="1254.4750327234972" w="50" h="26"/>
+    </glyph>
+    <glyph id="reactionVertex_1295622_430" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="SPRY2 binds CBL"/>
+      <bbox x="4317.246852367469" y="1343.4750327234967" w="12" h="12"/>
+      <port id="reactionVertex_1295622.1" x="4323.246852367469" y="1359.4750327234967"/>
+      <port id="reactionVertex_1295622.2" x="4323.246852367469" y="1339.4750327234967"/>
+    </glyph>
+    <glyph id="reactionVertex_5654641_326" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3:p-FRS2:p-PPTN11 binds GRB2:GAB1:PI3KR1"/>
+      <bbox x="2742.246852367461" y="438.47503272349616" w="10" h="10"/>
+      <port id="reactionVertex_5654641.1" x="2738.9133523674614" y="443.47503272349616"/>
+      <port id="reactionVertex_5654641.2" x="2755.580352367461" y="443.47503272349616"/>
+    </glyph>
+    <glyph id="reactionVertex_1295613_427" class="association" compartmentRef="compartmentVertex_70101_1">
+      <label text="SPRY2 binds GRB2"/>
+      <bbox x="4335.246852367469" y="1174.4750327234972" w="10" h="10"/>
+      <port id="reactionVertex_1295613.1" x="4340.246852367469" y="1187.8084327234972"/>
+      <port id="reactionVertex_1295613.2" x="4340.246852367469" y="1171.1416327234972"/>
+    </glyph>
+    <glyph id="reactionVertex_5654628_173" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 phosphorylates FRS3"/>
+      <bbox x="1024.2468523674606" y="195.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654628.1" x="1020.2468523674606" y="201.47503272349616"/>
+      <port id="reactionVertex_5654628.2" x="1040.2468523674606" y="201.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_1295625_429" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>118</w>
+          <h>51</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="PPA2A (A:C):Y55/Y227 p-SPRY2:GRB2"/>
+      <bbox x="4283.246852367469" y="1206.4750327234972" w="118" h="51"/>
+    </glyph>
+    <glyph id="entityVertex_29370_412" class="simple chemical" compartmentRef="compartmentVertex_70101_1">
+      <label text="ADP"/>
+      <bbox x="4161.246852367469" y="1088.4750327234963" w="52" h="28"/>
+    </glyph>
+    <glyph id="entityVertex_182964_390" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>91</w>
+          <h>39</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="p-Y371-CBL:GRB2"/>
+      <bbox x="3759.246852367467" y="515.4750327234962" w="91" h="39"/>
+    </glyph>
+    <glyph id="entityVertex_5654362_394" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>106</w>
+          <h>64</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Ub-Activated FGFR3 complex:Ub-p-FRS2"/>
+      <bbox x="4204.246852367469" y="320.47503272349616" w="106" h="64"/>
+    </glyph>
+    <glyph id="entityVertex_1295598_294" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>92</w>
+          <h>39</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="SPRY2:B-RAF"/>
+      <bbox x="2095.2468523674606" y="896.4750327234962" w="92" h="39"/>
+    </glyph>
+    <glyph id="entityVertex_74789_322" class="macromolecule" compartmentRef="compartmentVertex_70101_1">
+      <label text="PIK3R1"/>
+      <bbox x="2721.246852367461" y="679.4750327234962" w="63" h="31"/>
+    </glyph>
+    <glyph id="reactionVertex_5654222_110" class="process" compartmentRef="compartmentVertex_70101_1">
+      <label text="Activated FGFR3 phosphorylates PLCG1"/>
+      <bbox x="43.24685236746063" y="384.47503272349616" w="12" h="12"/>
+      <port id="reactionVertex_5654222.1" x="39.24685236746063" y="390.47503272349616"/>
+      <port id="reactionVertex_5654222.2" x="59.24685236746063" y="390.47503272349616"/>
+    </glyph>
+    <glyph id="entityVertex_5654301_200" class="complex" compartmentRef="compartmentVertex_70101_1">
+      <extension>
+        <nwt:extraInfo 
+          xmlns:nwt="https://newteditor.org/">
+          <w>126</w>
+          <h>36</h>
+          <minW>0</minW>
+          <minH>0</minH>
+          <WLBias>0</WLBias>
+          <WRBias>0</WRBias>
+          <HTBias>0</HTBias>
+          <HBBias>0</HBBias>
+        </nwt:extraInfo>
+      </extension>
+      <label text="Activated FGFR3:p-8T-FRS2"/>
+      <bbox x="1286.2468523674606" y="427.47503272349616" w="126" h="36"/>
+    </glyph>
+    <glyph id="entityVertex_113595_444" class="unspecified entity" compartmentRef="compartmentVertex_70101_1">
+      <label text="Ub"/>
+      <bbox x="4148.246852367469" y="1494.4750327234963" w="48" h="21"/>
+    </glyph>
+    <glyph id="nwtN_7a211576-608a-4c49-a693-901397bf834f" class="process" compartmentRef="compartmentVertex_70101_1">
+      <bbox x="2037.150529033677" y="815.7009236560326" w="14.285714285714286" h="14.285714285714286"/>
+      <port id="nwtN_7a211576-608a-4c49-a693-901397bf834f.1" x="2034.293386176534" y="822.8437807988897"/>
+      <port id="nwtN_7a211576-608a-4c49-a693-901397bf834f.2" x="2054.293386176534" y="822.8437807988897"/>
+    </glyph>
+    <glyph id="nwtN_2d6d1565-c51b-4c56-8d3d-cf5954dd8088" class="process" compartmentRef="compartmentVertex_70101_1">
+      <bbox x="2402.1049994279483" y="785.7626254386607" w="14.285714285714286" h="14.285714285714286"/>
+      <port id="nwtN_2d6d1565-c51b-4c56-8d3d-cf5954dd8088.1" x="2399.2478565708057" y="792.9054825815178"/>
+      <port id="nwtN_2d6d1565-c51b-4c56-8d3d-cf5954dd8088.2" x="2419.2478565708057" y="792.9054825815178"/>
+    </glyph>
+    <glyph id="nwtN_4ca9906c-3dc1-4fa1-acbf-1650b122bea5" class="process" compartmentRef="compartmentVertex_70101_1">
+      <bbox x="3697.700054913179" y="298.05864543603127" w="14.285714285714286" h="14.285714285714286"/>
+      <port id="nwtN_4ca9906c-3dc1-4fa1-acbf-1650b122bea5.1" x="3694.8429120560363" y="305.20150257888844"/>
+      <port id="nwtN_4ca9906c-3dc1-4fa1-acbf-1650b122bea5.2" x="3714.8429120560363" y="305.20150257888844"/>
+    </glyph>
+    <arc id="arc_394_output_392" class="production" source="reactionVertex_5654679.2" target="entityVertex_5654362_394">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4185.871852367469" y="342.47503272349616"/>
+      <end x="4200.519834000123" y="345.5571036543077"/>
+    </arc>
+    <arc id="arc_165_input_198" class="consumption" source="entityVertex_5654180_165" target="reactionVertex_5654565.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="893.8718523674606" y="343.76472866944215"/>
+      <next x="1050.2468523674609" y="369.47503272349627"/>
+      <next x="1215.2468523674613" y="475.4750327234964"/>
+      <end x="1232.6218523674606" y="475.47503272349616"/>
+    </arc>
+    <arc id="arc_101_input_110" class="consumption" source="entityVertex_5654226_101" target="reactionVertex_5654222.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="121.62185236746063" y="386.2623255411757"/>
+      <next x="88.24685236746082" y="388.47503272349616"/>
+      <end x="38.62185236746063" y="390.47503272349616"/>
+    </arc>
+    <arc id="arc_325_output_324" class="production" source="reactionVertex_5654637.2" target="entityVertex_5654203_325">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2742.246852367461" y="218.4335327234959"/>
+      <end x="2825.787086238924" y="266.096746791932"/>
+    </arc>
+    <arc id="arc_410_input_409" class="consumption" source="entityVertex_113592_410" target="reactionVertex_1295609.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_410_input_409_card" class="stoichiometry">
+        <label text="2"/>
+        <bbox x="3972.8387555161803" y="816.0541542837377" w="10" h="16"/>
+      </glyph>
+      <start x="3960.149213201102" y="830.7254769663845"/>
+      <next x="4118.246852367466" y="860.4750327234951"/>
+      <end x="4112.246852367469" y="985.4500327234962"/>
+    </arc>
+    <arc id="arc_201_output_198" class="production" source="reactionVertex_5654565.2" target="entityVertex_29370_201">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_201_output_198_card" class="stoichiometry">
+        <label text="8"/>
+        <bbox x="1294.7055210644492" y="484.18663146713453" w="10" h="16"/>
+      </glyph>
+      <start x="1253.8718523674606" y="475.47503272349616"/>
+      <next x="1261.2468523674609" y="471.47503272349644"/>
+      <end x="1313.77102647934" y="513.4187976617595"/>
+    </arc>
+    <arc id="arc_432_output_430" class="production" source="reactionVertex_1295622.2" target="entityVertex_934544_432">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4323.246852367469" y="1338.8500327234967"/>
+      <next x="4319.246852367469" y="1382.4750327234972"/>
+      <end x="4225.6846807239635" y="1425.5433339562212"/>
+    </arc>
+    <arc id="arc_433_catalyst_442" class="catalysis" source="entityVertex_934576_433" target="reactionVertex_934604_442">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4343.720716003832" y="1474.1000327234963"/>
+      <next x="4370.246852367468" y="1505.4750327234947"/>
+      <next x="4349.246852367469" y="1508.475032723498"/>
+      <end x="4342.722720732199" y="1509.290549177906"/>
+    </arc>
+    <arc id="arc_230_output_667" class="production" source="reactionVertex_8941628.2" target="entityVertex_29420_230">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1933.8718523674606" y="615.4750327234962"/>
+      <next x="1951.2468523674602" y="620.4750327234924"/>
+      <end x="1931.2848162485318" y="704.8978104764649"/>
+    </arc>
+    <arc id="arc_355_input_362" class="consumption" source="entityVertex_179856_355" target="reactionVertex_5654709.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3360.8727593212434" y="475.3235375374923"/>
+      <next x="3425.2468523674634" y="514.4750327234966"/>
+      <end x="3461.6218523674625" y="517.4750327234962"/>
+    </arc>
+    <arc id="arc_219_output_217" class="production" source="reactionVertex_5654416.2" target="entityVertex_5654308_219">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="1617.2468523674606" y="348.5167327234964"/>
+      <end x="1798.5010187730118" y="348.1060300862311"/>
+    </arc>
+    <arc id="arc_411_input_430" class="consumption" source="entityVertex_934598_411" target="reactionVertex_1295622.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4394.492093615218" y="1120.113674952229"/>
+      <next x="4434.246852367468" y="1149.4750327235017"/>
+      <next x="4428.246852367469" y="1266.4750327235"/>
+      <next x="4323.24685236747" y="1305.4750327234945"/>
+      <end x="4323.246852367469" y="1360.1000327234967"/>
+    </arc>
+    <arc id="arc_200_inhibitor_169" class="inhibition" source="entityVertex_5654301_200" target="reactionVertex_5654408_169">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1298.7791104319767" y="426.85003272349616"/>
+      <next x="1013.2468523674606" y="321.4750327234961"/>
+      <end x="1012.5581815450297" y="321.2167811650845"/>
+    </arc>
+    <arc id="arc_193_input_194" class="consumption" source="entityVertex_5654300_193" target="reactionVertex_5654634.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="873.8718523674606" y="470.44530711374"/>
+      <next x="903.2468523674602" y="468.4750327234961"/>
+      <end x="921.6218523674606" y="470.47503272349616"/>
+    </arc>
+    <arc id="arc_404_input_403" class="consumption" source="entityVertex_1295605_404" target="reactionVertex_1295632.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4115.040712016592" y="658.1000327234962"/>
+      <end x="4119.246852367469" y="720.1000327234962"/>
+    </arc>
+    <arc id="nwtE_f954715f-8892-4f21-8799-7b9b54c3fc27" class="consumption" source="entityVertex_5654303_175" target="reactionVertex_5654633.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="1379.156602618298" y="209.84589888139345"/>
+      <end x="2052.288552367461" y="285.47503272349616"/>
+    </arc>
+    <arc id="arc_218_input_309" class="consumption" source="entityVertex_109797_218" target="reactionVertex_5654646.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1523.4416569874872" y="543.9182948195978"/>
+      <next x="1652.2468523674604" y="584.4750327234959"/>
+      <end x="1701.2885523674609" y="581.4750327234962"/>
+    </arc>
+    <arc id="arc_202_catalyst_198" class="catalysis" source="entityVertex_1268261_202" target="reactionVertex_5654565_198">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1992.6827534987037" y="994.9414777782415"/>
+      <next x="1420.2468523674604" y="998.475032723496"/>
+      <next x="1248.2468523674604" y="490.47503272349616"/>
+      <end x="1246.3600641362632" y="484.81466802990406"/>
+    </arc>
+    <arc id="arc_196_output_194" class="production" source="reactionVertex_5654634.2" target="entityVertex_5654314_196">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="942.8718523674606" y="470.47503272349616"/>
+      <next x="955.2468523674604" y="469.47503272349616"/>
+      <end x="993.4968914292282" y="469.666282918805"/>
+    </arc>
+    <arc id="arc_325_input_331" class="consumption" source="entityVertex_5654203_325" target="reactionVertex_5654640.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2947.8718523674615" y="282.0055079301078"/>
+      <next x="2998.2468523674625" y="268.475032723496"/>
+      <end x="3045.2883523674623" y="266.47503272349616"/>
+    </arc>
+    <arc id="arc_433_input_442" class="consumption" source="entityVertex_934576_433" target="reactionVertex_934604.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4327.236909185651" y="1474.1000327234963"/>
+      <next x="4330.246852367469" y="1494.4750327234976"/>
+      <end x="4333.246852367469" y="1521.1000327234963"/>
+    </arc>
+    <arc id="arc_332_input_342" class="consumption" source="entityVertex_74787_332" target="reactionVertex_5654643.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3029.4846492012352" y="552.8500327234962"/>
+      <next x="3067.246852367462" y="384.47503272349473"/>
+      <end x="3087.2883523674623" y="382.47503272349616"/>
+    </arc>
+    <arc id="arc_428_output_447" class="production" source="reactionVertex_1549564.2" target="entityVertex_74686_428">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4278.246852367469" y="1174.450032723497"/>
+      <next x="4277.246852367469" y="1139.475032723497"/>
+      <end x="4138.995881660272" y="1136.028332622763"/>
+    </arc>
+    <arc id="nwtE_94b67778-feff-4586-bf72-4da81c5e6512" class="production" source="nwtN_2d6d1565-c51b-4c56-8d3d-cf5954dd8088.2" target="entityVertex_167224_297">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2419.8728565708057" y="792.9054825815178"/>
+      <end x="2562.5347347385296" y="894.1280204625294"/>
+    </arc>
+    <arc id="arc_229_input_311" class="consumption" source="entityVertex_29438_229" target="reactionVertex_5654647.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1758.6390739762903" y="702.8929407545195"/>
+      <next x="1807.246852367461" y="653.4750327234962"/>
+      <end x="1830.6218523674606" y="652.4750327234962"/>
+    </arc>
+    <arc id="arc_101_output_95" class="production" source="reactionVertex_5654224.2" target="entityVertex_5654226_101">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="316.2052523674606" y="378.47503272349616"/>
+      <end x="238.99533943940247" y="380.59959343721"/>
+    </arc>
+    <arc id="arc_310_catalyst_311" class="catalysis" source="entityVertex_5654316_310" target="reactionVertex_5654647_311">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1809.4395467374338" y="476.10003272349616"/>
+      <next x="1838.2468523674613" y="636.4750327235"/>
+      <end x="1839.4756381954287" y="643.0285571393264"/>
+    </arc>
+    <arc id="arc_431_input_430" class="consumption" source="entityVertex_112199_431" target="reactionVertex_1295622.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4225.737864579302" y="1275.3503047889417"/>
+      <next x="4323.246852367469" y="1305.4750327234965"/>
+      <end x="4323.246852367469" y="1360.1000327234967"/>
+    </arc>
+    <arc id="arc_96_input_95" class="consumption" source="entityVertex_179838_96" target="reactionVertex_5654224.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="404.1575561404093" y="333.5569312298266"/>
+      <next x="386.2468523674605" y="376.47503272349616"/>
+      <end x="298.28845236746065" y="378.47503272349616"/>
+    </arc>
+    <arc id="arc_112_input_114" class="consumption" source="entityVertex_5654156_112" target="reactionVertex_5654148.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="-147.78710717011163" y="380.85003272349616"/>
+      <end x="-151.75314763253937" y="327.43336272349615"/>
+    </arc>
+    <arc id="arc_193_output_191" class="production" source="reactionVertex_5654625.2" target="entityVertex_5654300_193">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="716.2051523674604" y="481.47503272349616"/>
+      <end x="765.5035933908854" y="477.6423523930077"/>
+    </arc>
+    <arc id="arc_230_output_227" class="production" source="reactionVertex_5654413.2" target="entityVertex_29420_230">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1857.8718523674606" y="681.4750327234962"/>
+      <next x="1887.2468523674604" y="681.4750327234962"/>
+      <end x="1912.429681527029" y="706.9726472475592"/>
+    </arc>
+    <arc id="arc_411_output_447" class="production" source="reactionVertex_1549564.2" target="entityVertex_934598_411">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4278.246852367469" y="1174.450032723497"/>
+      <next x="4277.246852367468" y="1139.4750327234974"/>
+      <end x="4314.547534523622" y="1117.928675950067"/>
+    </arc>
+    <arc id="arc_328_input_342" class="consumption" source="entityVertex_5654199_328" target="reactionVertex_5654643.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2945.3974806734645" y="422.741777553016"/>
+      <next x="3067.2468523674625" y="384.4750327234961"/>
+      <end x="3087.2883523674623" y="382.47503272349616"/>
+    </arc>
+    <arc id="arc_199_input_198" class="consumption" source="entityVertex_113592_199" target="reactionVertex_5654565.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_199_input_198_card" class="stoichiometry">
+        <label text="8"/>
+        <bbox x="1206.6849853935391" y="480.10336408723083" w="10" h="16"/>
+      </glyph>
+      <start x="1208.8861138493528" y="515.8844303679448"/>
+      <next x="1215.2468523674604" y="475.47503272349576"/>
+      <end x="1232.6218523674606" y="475.47503272349616"/>
+    </arc>
+    <arc id="arc_212_catalyst_447" class="catalysis" source="entityVertex_162563_212" target="reactionVertex_1549564_447">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2013.2798756795144" y="539.0650061553513"/>
+      <next x="3875.2468523674665" y="1215.475032723497"/>
+      <next x="4262.246852367468" y="1184.4750327234972"/>
+      <end x="4268.681509488281" y="1184.0728666534462"/>
+    </arc>
+    <arc id="arc_323_output_320" class="production" source="reactionVertex_177931.2" target="entityVertex_179864_323">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2689.246852367461" y="579.5167327234961"/>
+      <end x="2690.9103334331317" y="546.2226136554616"/>
+    </arc>
+    <arc id="arc_408_output_407" class="production" source="reactionVertex_1295599.2" target="entityVertex_934550_408">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4245.871852367469" y="796.4750327234962"/>
+      <end x="4304.49688066043" y="796.1803517520367"/>
+    </arc>
+    <arc id="arc_231_output_311" class="production" source="reactionVertex_5654647.2" target="entityVertex_109783_231">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1851.8718523674606" y="652.4750327234962"/>
+      <next x="1891.2468523674606" y="656.475032723496"/>
+      <end x="2003.5592673363928" y="633.4365886273049"/>
+    </arc>
+    <arc id="arc_413_catalyst_409" class="catalysis" source="entityVertex_65043_413" target="reactionVertex_1295609_409">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4025.871852367468" y="982.8784418144052"/>
+      <next x="4096.246852367468" y="992.475032723496"/>
+      <end x="4102.69955543131" y="993.2816206064763"/>
+    </arc>
+    <arc id="arc_357_output_354" class="production" source="reactionVertex_5654705.2" target="entityVertex_29370_357">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3472.8718523674625" y="461.47503272349616"/>
+      <next x="3489.246852367463" y="458.4750327234971"/>
+      <end x="3549.6429974909415" y="540.1139599248876"/>
+    </arc>
+    <arc id="arc_165_input_169" class="consumption" source="entityVertex_5654180_165" target="reactionVertex_5654408.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="893.8718523674606" y="327.3430364548395"/>
+      <next x="962.2468523674604" y="321.4750327234962"/>
+      <end x="994.6218523674606" y="318.47503272349616"/>
+    </arc>
+    <arc id="arc_294_input_293" class="consumption" source="entityVertex_1295598_294" target="reactionVertex_1295634.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2187.8718523674606" y="914.7733574657642"/>
+      <end x="2227.6218523674606" y="913.4750327234962"/>
+    </arc>
+    <arc id="arc_327_input_389" class="consumption" source="entityVertex_5654198_327" target="reactionVertex_5654730.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2501.7916552348443" y="429.85003272349616"/>
+      <next x="2621.246852367462" y="169.4750327234961"/>
+      <next x="3746.246852367466" y="162.4750327234961"/>
+      <next x="3894.2468523674665" y="346.4750327234961"/>
+      <end x="3924.288352367467" y="348.47503272349616"/>
+    </arc>
+    <arc id="arc_224_input_222" class="consumption" source="entityVertex_5654310_224" target="reactionVertex_5654631.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2212.8718523674606" y="290.6421450229614"/>
+      <next x="2249.2468523674606" y="289.47503272349616"/>
+      <end x="2259.6218523674606" y="291.47503272349616"/>
+    </arc>
+    <arc id="arc_357_output_362" class="production" source="reactionVertex_5654709.2" target="entityVertex_29370_357">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3482.8718523674625" y="517.4750327234962"/>
+      <next x="3495.246852367462" y="514.475032723496"/>
+      <end x="3542.612785318866" y="544.3903587980661"/>
+    </arc>
+    <arc id="arc_444_input_442" class="consumption" source="entityVertex_113595_444" target="reactionVertex_934604.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4196.609681692198" y="1503.3559839392578"/>
+      <next x="4330.246852367469" y="1494.4750327234963"/>
+      <end x="4333.246852367469" y="1521.1000327234963"/>
+    </arc>
+    <arc id="arc_414_inhibitor_409" class="inhibition" source="entityVertex_934578_414" target="reactionVertex_1295609_409">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4306.621852367469" y="998.3858977023991"/>
+      <next x="4121.246852367468" y="994.475032723496"/>
+      <end x="4119.693280938897" y="994.475032723496"/>
+    </arc>
+    <arc id="arc_356_input_354" class="consumption" source="entityVertex_113592_356" target="reactionVertex_5654705.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3368.5605160566065" y="530.7371895295532"/>
+      <next x="3440.246852367463" y="459.4750327234961"/>
+      <end x="3451.6218523674625" y="461.47503272349616"/>
+    </arc>
+    <arc id="arc_358_output_354" class="production" source="reactionVertex_5654705.2" target="entityVertex_179838_358">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3472.8718523674625" y="461.47503272349616"/>
+      <next x="3489.246852367464" y="458.4750327234956"/>
+      <end x="3539.3796924375633" y="424.410410624582"/>
+    </arc>
+    <arc id="arc_97_input_163" class="consumption" source="entityVertex_5654146_97" target="reactionVertex_5654409.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="575.7579925583848" y="365.47255712551305"/>
+      <next x="661.2468523674604" y="346.4750327234962"/>
+      <end x="703.2468523674606" y="338.10003272349616"/>
+    </arc>
+    <arc id="arc_408_input_409" class="consumption" source="entityVertex_934550_408" target="reactionVertex_1295609.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4310.351039125279" y="807.6361412698553"/>
+      <next x="4118.246852367469" y="860.4750327234963"/>
+      <end x="4112.246852367469" y="985.4500327234962"/>
+    </arc>
+    <arc id="arc_218_input_217" class="consumption" source="entityVertex_109797_218" target="reactionVertex_5654416.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1489.5810286680387" y="515.8500327234962"/>
+      <next x="1585.2468523674604" y="357.475032723496"/>
+      <end x="1608.2885523674609" y="357.47503272349616"/>
+    </arc>
+    <arc id="arc_428_input_427" class="consumption" source="entityVertex_74686_428" target="reactionVertex_1295613.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4135.871852367469" y="1139.106243903621"/>
+      <next x="4338.24685236747" y="1160.4750327234974"/>
+      <end x="4340.246852367469" y="1188.4334327234972"/>
+    </arc>
+    <arc id="arc_332_input_331" class="consumption" source="entityVertex_74787_332" target="reactionVertex_5654640.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3022.9144055589513" y="552.8500327234962"/>
+      <next x="2998.246852367462" y="268.47503272350207"/>
+      <end x="3045.2883523674623" y="266.47503272349616"/>
+    </arc>
+    <arc id="arc_411_output_409" class="production" source="reactionVertex_1295609.2" target="entityVertex_934598_411">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4112.246852367469" y="1003.5000327234961"/>
+      <next x="4236.246852367469" y="1054.4750327234963"/>
+      <end x="4306.642834380887" y="1076.7815784643735"/>
+    </arc>
+    <arc id="arc_170_input_169" class="consumption" source="entityVertex_113592_170" target="reactionVertex_5654408.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_170_input_169_card" class="stoichiometry">
+        <label text="6"/>
+        <bbox x="936.9077557319349" y="275.4467654086862" w="10" h="16"/>
+      </glyph>
+      <start x="931.3360025266293" y="278.87837379649676"/>
+      <next x="962.2468523674609" y="321.47503272349644"/>
+      <end x="994.6218523674606" y="318.47503272349616"/>
+    </arc>
+    <arc id="arc_170_input_173" class="consumption" source="entityVertex_113592_170" target="reactionVertex_5654628.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_170_input_173_card" class="stoichiometry">
+        <label text="5"/>
+        <bbox x="946.1229221813783" y="224.00780405404697" w="10" h="16"/>
+      </glyph>
+      <start x="936.8523753811137" y="252.97828690675036"/>
+      <next x="1001.2468523674611" y="203.47503272349587"/>
+      <end x="1019.6218523674606" y="201.47503272349616"/>
+    </arc>
+    <arc id="arc_112_output_110" class="production" source="reactionVertex_5654222.2" target="entityVertex_5654156_112">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="59.87185236746063" y="390.47503272349616"/>
+      <next x="3.2468523674606864" y="393.4750327234961"/>
+      <end x="-86.01235236534693" y="400.3411253952506"/>
+    </arc>
+    <arc id="arc_391_output_389" class="production" source="reactionVertex_5654730.2" target="entityVertex_5654307_391">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3942.2053523674663" y="348.47503272349616"/>
+      <next x="3968.246852367467" y="346.4750327234961"/>
+      <end x="3999.4996778653335" y="345.1451252555018"/>
+    </arc>
+    <arc id="arc_223_input_222" class="consumption" source="entityVertex_113592_223" target="reactionVertex_5654631.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_223_input_222_card" class="stoichiometry">
+        <label text="2"/>
+        <bbox x="2208.001011242293" y="309.4889636596481" w="10" h="16"/>
+      </glyph>
+      <start x="2200.5796552379816" y="340.5162394690476"/>
+      <next x="2249.2468523674606" y="289.4750327234962"/>
+      <end x="2259.6218523674606" y="291.47503272349616"/>
+    </arc>
+    <arc id="arc_295_input_296" class="consumption" source="entityVertex_1295587_295" target="reactionVertex_1295604.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2414.8718523674606" y="912.4655218539309"/>
+      <end x="2436.288552367461" y="911.4750327234962"/>
+    </arc>
+    <arc id="arc_229_input_227" class="consumption" source="entityVertex_29438_229" target="reactionVertex_5654413.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1765.3607244966179" y="704.6992922093478"/>
+      <next x="1810.2468523674609" y="680.475032723496"/>
+      <end x="1836.6218523674606" y="681.4750327234962"/>
+    </arc>
+    <arc id="arc_200_output_198" class="production" source="reactionVertex_5654565.2" target="entityVertex_5654301_200">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1253.8718523674606" y="475.47503272349616"/>
+      <next x="1261.24685236746" y="471.47503272349655"/>
+      <end x="1291.698291594994" y="462.4780165880887"/>
+    </arc>
+    <arc id="arc_418_catalyst_415" class="catalysis" source="entityVertex_947860_418" target="reactionVertex_934559_415">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4235.871852367469" y="893.3097101428509"/>
+      <next x="4340.246852367469" y="876.475032723496"/>
+      <end x="4346.800376783299" y="875.246246895528"/>
+    </arc>
+    <arc id="arc_443_output_442" class="production" source="reactionVertex_934604.2" target="entityVertex_934572_443">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4333.246852367469" y="1499.8500327234963"/>
+      <end x="4340.858482057799" y="1563.756440555805"/>
+    </arc>
+    <arc id="arc_224_output_211" class="production" source="reactionVertex_5654633.2" target="entityVertex_5654310_224">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2070.2051523674604" y="285.47503272349616"/>
+      <end x="2095.5053906347835" y="288.01270222477933"/>
+    </arc>
+    <arc id="arc_225_activator_667" class="stimulation" source="entityVertex_5654312_225" target="reactionVertex_8941628_667">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2420.770892315158" y="318.88295614767645"/>
+      <next x="1931.2468523674604" y="610.4750327234962"/>
+      <end x="1931.2468361174604" y="610.4750428797462"/>
+    </arc>
+    <arc id="arc_165_catalyst_169" class="catalysis" source="entityVertex_5654180_165" target="reactionVertex_5654408_169">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="893.8718523674606" y="336.67569061823303"/>
+      <next x="961.2468523674604" y="340.4750327234962"/>
+      <next x="991.2468523674604" y="325.47503272349616"/>
+      <end x="996.0767673955859" y="323.0600752094335"/>
+    </arc>
+    <arc id="arc_175_output_173" class="production" source="reactionVertex_5654628.2" target="entityVertex_5654303_175">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1040.8718523674606" y="201.47503272349616"/>
+      <next x="1063.1818795029774" y="199.93308183245702"/>
+      <end x="1190.085344408709" y="199.70778542058412"/>
+    </arc>
+    <arc id="arc_446_output_445" class="production" source="reactionVertex_1295621.2" target="entityVertex_1370875_446">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4195.205352367469" y="1590.4750327234963"/>
+      <next x="4143.246852367469" y="1591.4750327234965"/>
+      <end x="4113.995548012327" y="1592.3204461441653"/>
+    </arc>
+    <arc id="arc_405_input_407" class="consumption" source="entityVertex_1295593_405" target="reactionVertex_1295599.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4172.871852367469" y="797.0221818463032"/>
+      <end x="4224.621852367469" y="796.4750327234962"/>
+    </arc>
+    <arc id="arc_404_catalyst_403" class="catalysis" source="entityVertex_1295605_404" target="reactionVertex_1295632_403">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4100.619074589691" y="658.1000327234962"/>
+      <next x="4089.2468523674684" y="691.4750327234968"/>
+      <next x="4105.246852367469" y="701.4750327235115"/>
+      <end x="4110.158592548329" y="704.2817413982831"/>
+    </arc>
+    <arc id="arc_219_catalyst_227" class="catalysis" source="entityVertex_5654308_219" target="reactionVertex_5654413_227">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1925.5292379306406" y="373.0765306367996"/>
+      <next x="1936.2468523674606" y="378.4750327234937"/>
+      <next x="1852.2468523674609" y="666.4750327234932"/>
+      <end x="1850.360064136263" y="672.1353974170883"/>
+    </arc>
+    <arc id="arc_97_input_191" class="consumption" source="entityVertex_5654146_97" target="reactionVertex_5654625.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="549.9951396989142" y="404.87675274265246"/>
+      <next x="646.2468523674605" y="482.4750327234961"/>
+      <end x="698.2885523674609" y="481.47503272349616"/>
+    </arc>
+    <arc id="arc_164_input_163" class="consumption" source="entityVertex_170963_164" target="reactionVertex_5654409.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="654.764997528751" y="426.85003272349616"/>
+      <next x="661.2468523674607" y="346.4750327234964"/>
+      <end x="703.2468523674606" y="338.10003272349616"/>
+    </arc>
+    <arc id="arc_297_output_296" class="production" source="reactionVertex_1295604.2" target="entityVertex_167224_297">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2454.2051523674604" y="911.4750327234962"/>
+      <next x="2483.24685236746" y="911.4750327234962"/>
+      <end x="2545.4993744995772" y="908.9724187684362"/>
+    </arc>
+    <arc id="arc_408_input_415" class="consumption" source="entityVertex_934550_408" target="reactionVertex_934559.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4353.350799735889" y="815.1000327234962"/>
+      <next x="4354.246852367468" y="843.4750327234859"/>
+      <end x="4356.246852367469" y="884.1000327234962"/>
+    </arc>
+    <arc id="arc_167_input_166" class="consumption" source="entityVertex_191482_167" target="reactionVertex_5654623.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="625.6458422664505" y="208.10003272349616"/>
+      <next x="684.2468523674603" y="243.47503272349616"/>
+      <end x="721.2468523674606" y="208.10003272349616"/>
+    </arc>
+    <arc id="arc_295_output_293" class="production" source="reactionVertex_1295634.2" target="entityVertex_1295587_295">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2248.8718523674606" y="913.4750327234962"/>
+      <end x="2288.496970508209" y="913.9119902725462"/>
+    </arc>
+    <arc id="arc_172_output_173" class="production" source="reactionVertex_5654628.2" target="entityVertex_29370_172">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_172_output_173_card" class="stoichiometry">
+        <label text="5"/>
+        <bbox x="1076.775405655073" y="207.76020478828656" w="10" h="16"/>
+      </glyph>
+      <start x="1040.8718523674606" y="201.47503272349616"/>
+      <next x="1055.2468523674602" y="199.47503272349587"/>
+      <end x="1094.561845967001" y="238.42933830836208"/>
+    </arc>
+    <arc id="arc_393_input_392" class="consumption" source="entityVertex_113595_393" target="reactionVertex_5654679.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4075.9931137870963" y="528.0586314583519"/>
+      <next x="4156.246852367469" y="343.475032723496"/>
+      <end x="4164.621852367469" y="342.47503272349616"/>
+    </arc>
+    <arc id="arc_202_activator_293" class="stimulation" source="entityVertex_1268261_202" target="reactionVertex_1295634_293">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2143.3840847442725" y="993.1568356642539"/>
+      <next x="2239.2468523674606" y="991.4750327234963"/>
+      <next x="2238.2468523674597" y="922.4750327234966"/>
+      <end x="2238.2468523674597" y="922.4750064734966"/>
+    </arc>
+    <arc id="arc_390_input_389" class="consumption" source="entityVertex_182964_390" target="reactionVertex_5654730.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3814.302223720252" y="514.8500327234962"/>
+      <next x="3894.2468523674656" y="346.4750327234967"/>
+      <next x="4000.246852367468" y="344.47503272349513"/>
+      <end x="3924.288352367467" y="348.47503272349616"/>
+    </arc>
+    <arc id="arc_433_output_430" class="production" source="reactionVertex_1295622.2" target="entityVertex_934576_433">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4323.246852367469" y="1338.8500327234967"/>
+      <next x="4319.246852367469" y="1382.4750327234572"/>
+      <end x="4321.977083122792" y="1423.7318530261289"/>
+    </arc>
+    <arc id="arc_228_input_311" class="consumption" source="entityVertex_109796_228" target="reactionVertex_5654647.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1766.8718523674606" y="645.9047202234962"/>
+      <next x="1807.2468523674604" y="653.4750327234962"/>
+      <end x="1830.6218523674606" y="652.4750327234962"/>
+    </arc>
+    <arc id="arc_192_input_191" class="consumption" source="entityVertex_1169480_192" target="reactionVertex_5654625.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="634.4370508025991" y="544.9526926150218"/>
+      <next x="646.2468523674603" y="482.4750327234966"/>
+      <end x="698.2885523674609" y="481.47503272349616"/>
+    </arc>
+    <arc id="arc_224_catalyst_222" class="catalysis" source="entityVertex_5654310_224" target="reactionVertex_5654631_222">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2205.57926352411" y="272.92356040366246"/>
+      <next x="2260.2468523674606" y="251.47503272349616"/>
+      <next x="2266.2468523674606" y="275.47503272349616"/>
+      <end x="2267.895178539222" y="282.068337410542"/>
+    </arc>
+    <arc id="arc_412_output_409" class="production" source="reactionVertex_1295609.2" target="entityVertex_29370_412">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_412_output_409_card" class="stoichiometry">
+        <label text="2"/>
+        <bbox x="4210.359812544939" y="1056.9358064271994" w="10" h="16"/>
+      </glyph>
+      <start x="4112.246852367469" y="1003.5000327234961"/>
+      <next x="4236.24685236747" y="1054.4750327234967"/>
+      <end x="4202.501358080187" y="1087.5318434538951"/>
+    </arc>
+    <arc id="arc_328_output_326" class="production" source="reactionVertex_5654641.2" target="entityVertex_5654199_328">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2756.205352367461" y="443.47503272349616"/>
+      <end x="2817.4971781385625" y="442.4605875860073"/>
+    </arc>
+    <arc id="arc_414_output_415" class="production" source="reactionVertex_934559.2" target="entityVertex_934578_414">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4356.246852367469" y="862.8500327234962"/>
+      <next x="4358.246852367468" y="901.475032723448"/>
+      <end x="4358.246852367469" y="966.7250327234962"/>
+    </arc>
+    <arc id="arc_323_input_326" class="consumption" source="entityVertex_179864_323" target="reactionVertex_5654641.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2696.249240902493" y="506.85003272349616"/>
+      <next x="2711.246852367461" y="446.4750327234973"/>
+      <end x="2738.2883523674614" y="443.47503272349616"/>
+    </arc>
+    <arc id="arc_443_input_445" class="consumption" source="entityVertex_934572_443" target="reactionVertex_1295621.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4290.621852367469" y="1590.804291398575"/>
+      <end x="4177.288352367469" y="1590.4750327234963"/>
+    </arc>
+    <arc id="arc_188_input_194" class="consumption" source="entityVertex_113592_188" target="reactionVertex_5654634.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_188_input_194_card" class="stoichiometry">
+        <label text="3"/>
+        <bbox x="882.2573760567628" y="499.9519028169758" w="10" h="16"/>
+      </glyph>
+      <start x="881.7221725039886" y="535.0797024897113"/>
+      <next x="903.2468523674604" y="468.47503272349627"/>
+      <end x="921.6218523674606" y="470.47503272349616"/>
+    </arc>
+    <arc id="arc_429_output_427" class="production" source="reactionVertex_1295613.2" target="entityVertex_1295625_429">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4340.246852367469" y="1170.5166327234972"/>
+      <end x="4341.1326529430335" y="1202.727297832067"/>
+    </arc>
+    <arc id="arc_358_output_362" class="production" source="reactionVertex_5654709.2" target="entityVertex_179838_358">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3482.8718523674625" y="517.4750327234962"/>
+      <next x="3495.2468523674625" y="514.4750327234964"/>
+      <end x="3552.0134896524605" y="428.5366512781533"/>
+    </arc>
+    <arc id="arc_172_output_169" class="production" source="reactionVertex_5654408.2" target="entityVertex_29370_172">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_172_output_169_card" class="stoichiometry">
+        <label text="6"/>
+        <bbox x="1079.9013262862977" y="264.93786896133525" w="10" h="16"/>
+      </glyph>
+      <start x="1015.8718523674606" y="318.47503272349616"/>
+      <next x="1053.2468523674602" y="320.47503272349627"/>
+      <end x="1096.5052536818314" y="269.177459483446"/>
+    </arc>
+    <arc id="arc_310_output_309" class="production" source="reactionVertex_5654646.2" target="entityVertex_5654316_310">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="1710.2468523674606" y="572.5167327234964"/>
+      <end x="1784.1489489995115" y="478.6377236534994"/>
+    </arc>
+    <arc id="arc_171_output_169" class="production" source="reactionVertex_5654408.2" target="entityVertex_5654196_171">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1015.8718523674606" y="318.47503272349616"/>
+      <next x="1060.1383967768684" y="320.475053949846"/>
+      <end x="1174.4986281356562" y="324.33199765018753"/>
+    </arc>
+    <arc id="arc_196_input_309" class="consumption" source="entityVertex_5654314_196" target="reactionVertex_5654646.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1065.0934188910658" y="490.10003272349616"/>
+      <next x="1112.2468523674604" y="586.475032723496"/>
+      <next x="1652.2468523674602" y="584.4750327234962"/>
+      <end x="1701.2885523674609" y="581.4750327234962"/>
+    </arc>
+    <arc id="arc_327_input_326" class="consumption" source="entityVertex_5654198_327" target="reactionVertex_5654641.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2552.8718523674606" y="447.9280143748723"/>
+      <next x="2711.2468523674606" y="446.47503272349616"/>
+      <end x="2738.2883523674614" y="443.47503272349616"/>
+    </arc>
+    <arc id="arc_228_input_667" class="consumption" source="entityVertex_109796_228" target="reactionVertex_8941628.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1766.8718523674606" y="630.2600936991058"/>
+      <next x="1809.2468523674609" y="621.475032723496"/>
+      <end x="1912.6218523674606" y="615.4750327234962"/>
+    </arc>
+    <arc id="arc_322_input_320" class="consumption" source="entityVertex_74789_322" target="reactionVertex_177931.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2736.871852367461" y="678.8500327234962"/>
+      <next x="2689.246852367461" y="630.4750327234965"/>
+      <end x="2689.246852367461" y="597.4333327234962"/>
+    </arc>
+    <arc id="arc_429_input_447" class="consumption" source="entityVertex_1295625_429" target="reactionVertex_1549564.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="4307.772625563345" y="1205.8500327234972"/>
+      <end x="4278.246852367469" y="1192.5000327234973"/>
+    </arc>
+    <arc id="arc_231_output_227" class="production" source="reactionVertex_5654413.2" target="entityVertex_109783_231">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1857.8718523674606" y="681.4750327234962"/>
+      <next x="1887.2468523674602" y="681.4750327234963"/>
+      <end x="2009.6787287727316" y="637.8586767541184"/>
+    </arc>
+    <arc id="arc_343_catalyst_362" class="catalysis" source="entityVertex_5654197_343" target="reactionVertex_5654709_362">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3262.871852367462" y="379.2074651559287"/>
+      <next x="3389.246852367463" y="376.4750327234964"/>
+      <next x="3464.2468523674625" y="503.4750327234962"/>
+      <end x="3467.05356104224" y="508.3867729043572"/>
+    </arc>
+    <arc id="arc_431_output_445" class="production" source="reactionVertex_1295621.2" target="entityVertex_112199_431">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4195.205352367469" y="1590.4750327234963"/>
+      <next x="4143.24685236747" y="1591.4750327235072"/>
+      <next x="4097.246852367469" y="1365.4750327235051"/>
+      <end x="4183.662723099168" y="1283.25410717295"/>
+    </arc>
+    <arc id="arc_193_catalyst_194" class="catalysis" source="entityVertex_5654300_193" target="reactionVertex_5654634_194">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="865.0732092419562" y="454.2055347855444"/>
+      <next x="913.2468523674607" y="432.47503272349616"/>
+      <next x="925.2468523674603" y="456.47503272349616"/>
+      <end x="927.6618098815231" y="461.30494775162146"/>
+    </arc>
+    <arc id="arc_411_input_427" class="consumption" source="entityVertex_934598_411" target="reactionVertex_1295613.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4349.621852367469" y="1121.100032723496"/>
+      <next x="4338.246852367469" y="1160.4750327234974"/>
+      <end x="4340.246852367469" y="1188.4334327234972"/>
+    </arc>
+    <arc id="arc_231_output_667" class="production" source="reactionVertex_8941628.2" target="entityVertex_109783_231">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1933.8718523674606" y="615.4750327234962"/>
+      <next x="1951.2468523674606" y="620.4750327234963"/>
+      <end x="2003.499561514047" y="622.6522289379374"/>
+    </arc>
+    <arc id="arc_101_catalyst_110" class="catalysis" source="entityVertex_5654226_101" target="reactionVertex_5654222_110">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="131.36549197184527" y="403.5793941224166"/>
+      <next x="64.24685236746083" y="433.47503272349616"/>
+      <next x="54.246852367460676" y="405.4750327234962"/>
+      <end x="52.36006413626327" y="399.814668029904"/>
+    </arc>
+    <arc id="arc_416_input_415" class="consumption" source="entityVertex_113592_416" target="reactionVertex_934559.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_416_input_415_card" class="stoichiometry">
+        <label text="2"/>
+        <bbox x="4353.395978076775" y="825.9360466911968" w="10" h="16"/>
+      </glyph>
+      <start x="4376.285885300899" y="845.923814160544"/>
+      <next x="4354.246852367468" y="843.4750327234963"/>
+      <end x="4356.246852367469" y="884.1000327234962"/>
+    </arc>
+    <arc id="arc_168_output_166" class="production" source="reactionVertex_5654623.2" target="entityVertex_5654297_168">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="728.8718523674606" y="200.47503272349616"/>
+      <end x="775.4971181653035" y="201.1826448860767"/>
+    </arc>
+    <arc id="arc_405_output_403" class="production" source="reactionVertex_1295632.2" target="entityVertex_1295593_405">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4119.246852367469" y="698.8500327234962"/>
+      <next x="4121.246852367468" y="736.4750327234785"/>
+      <end x="4121.246852367469" y="773.7250327234962"/>
+    </arc>
+    <arc id="arc_226_output_222" class="production" source="reactionVertex_5654631.2" target="entityVertex_29370_226">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_226_output_222_card" class="stoichiometry">
+        <label text="2"/>
+        <bbox x="2297.5915529533518" y="292.1198486861157" w="10" h="16"/>
+      </glyph>
+      <start x="2280.8718523674606" y="291.47503272349616"/>
+      <next x="2294.2468523674606" y="290.47503272349655"/>
+      <end x="2309.6289797914105" y="326.68712436737883"/>
+    </arc>
+    <arc id="arc_356_input_362" class="consumption" source="entityVertex_113592_356" target="reactionVertex_5654709.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3374.7953537740364" y="535.5267371725511"/>
+      <next x="3425.2468523674615" y="514.4750327234964"/>
+      <end x="3461.6218523674625" y="517.4750327234962"/>
+    </arc>
+    <arc id="arc_391_input_392" class="consumption" source="entityVertex_5654307_391" target="reactionVertex_5654679.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4121.871852367469" y="343.10934123413443"/>
+      <next x="4156.246852367469" y="343.47503272349616"/>
+      <end x="4164.621852367469" y="342.47503272349616"/>
+    </arc>
+    <arc id="arc_97_input_166" class="consumption" source="entityVertex_5654146_97" target="reactionVertex_5654623.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="549.9293850343986" y="352.0550212861511"/>
+      <next x="684.2468523674604" y="243.47503272349627"/>
+      <end x="721.2468523674606" y="208.10003272349616"/>
+    </arc>
+    <arc id="arc_343_output_342" class="production" source="reactionVertex_5654643.2" target="entityVertex_5654197_343">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="3105.2053523674617" y="382.47503272349616"/>
+      <end x="3142.497388066446" y="381.61854132166314"/>
+    </arc>
+    <arc id="arc_391_catalyst_392" class="catalysis" source="entityVertex_5654307_391" target="reactionVertex_5654679_392">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="4118.315361778031" y="315.6596586575751"/>
+      <next x="4154.246852367469" y="298.47503272349616"/>
+      <next x="4168.246852367469" y="328.47503272349616"/>
+      <end x="4170.661809881532" y="333.3049477516214"/>
+    </arc>
+    <arc id="arc_417_output_415" class="production" source="reactionVertex_934559.2" target="entityVertex_29370_417">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_417_output_415_card" class="stoichiometry">
+        <label text="2"/>
+        <bbox x="4369.064383630589" y="895.6677130721516" w="10" h="16"/>
+      </glyph>
+      <start x="4356.246852367469" y="862.8500327234962"/>
+      <next x="4358.24685236747" y="901.4750327234974"/>
+      <end x="4388.320567180134" y="924.6568545582588"/>
+    </arc>
+    <arc id="arc_225_output_222" class="production" source="reactionVertex_5654631.2" target="entityVertex_5654312_225">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2280.8718523674606" y="291.47503272349616"/>
+      <next x="2294.2468523674606" y="290.47503272349616"/>
+      <end x="2409.497743053574" y="293.2272927995824"/>
+    </arc>
+    <arc id="arc_171_input_324" class="consumption" source="entityVertex_5654196_171" target="reactionVertex_5654637.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1309.7248287245152" y="295.85003272349616"/>
+      <next x="1431.1540179080666" y="204.49005553563885"/>
+      <next x="2658.0997608009" y="208.47608971389457"/>
+      <end x="2733.2883523674614" y="209.47503272349616"/>
+    </arc>
+    <arc id="arc_228_input_227" class="consumption" source="entityVertex_109796_228" target="reactionVertex_5654413.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1756.8805440538124" y="653.47039478165"/>
+      <next x="1810.2468523674609" y="680.4750327234962"/>
+      <end x="1836.6218523674606" y="681.4750327234962"/>
+    </arc>
+    <arc id="arc_333_output_331" class="production" source="reactionVertex_5654640.2" target="entityVertex_5654195_333">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="3063.2053523674617" y="266.47503272349616"/>
+      <end x="3144.501092681549" y="271.1815421877277"/>
+    </arc>
+    <arc id="arc_165_output_163" class="production" source="reactionVertex_5654409.2" target="entityVertex_5654180_165">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="710.8718523674606" y="330.47503272349616"/>
+      <end x="759.4974771800231" y="331.6000452197474"/>
+    </arc>
+    <arc id="arc_100_input_95" class="consumption" source="entityVertex_167682_100" target="reactionVertex_5654224.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="336.7384254011693" y="347.10003272349616"/>
+      <next x="386.2468523674607" y="376.47503272349485"/>
+      <end x="298.28845236746065" y="378.47503272349616"/>
+    </arc>
+    <arc id="arc_113_output_110" class="production" source="reactionVertex_5654222.2" target="entityVertex_29370_113">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_113_output_110_card" class="stoichiometry">
+        <label text="4"/>
+        <bbox x="13.252250519078608" y="342.9633367283235" w="10" h="16"/>
+      </glyph>
+      <start x="59.87185236746063" y="390.47503272349616"/>
+      <next x="3.246852367460484" y="393.47503272349576"/>
+      <end x="25.79529771339012" y="344.6200678073154"/>
+    </arc>
+    <arc id="arc_298_output_296" class="production" source="reactionVertex_1295604.2" target="entityVertex_1295590_298">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2454.2051523674604" y="911.4750327234962"/>
+      <next x="2483.2468523674606" y="911.4750327234959"/>
+      <end x="2564.3510092503616" y="971.0010194265428"/>
+    </arc>
+    <arc id="arc_355_input_354" class="consumption" source="entityVertex_179856_355" target="reactionVertex_5654705.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3376.7788262315175" y="461.3696006678527"/>
+      <next x="3440.2468523674625" y="459.4750327234961"/>
+      <end x="3451.6218523674625" y="461.47503272349616"/>
+    </arc>
+    <arc id="arc_323_input_324" class="consumption" source="entityVertex_179864_323" target="reactionVertex_5654637.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2689.7138744843646" y="506.85003272349616"/>
+      <next x="2656.2468523674606" y="208.47503272349675"/>
+      <end x="2733.2883523674614" y="209.47503272349616"/>
+    </arc>
+    <arc id="arc_115_output_114" class="production" source="reactionVertex_5654148.2" target="entityVertex_167679_115">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="-151.75314763253937" y="309.51670272349617"/>
+      <next x="-153.75314763253934" y="280.4750327234984"/>
+      <end x="-143.98282592449038" y="207.1976199131294"/>
+    </arc>
+    <arc id="arc_406_output_403" class="production" source="reactionVertex_1295632.2" target="entityVertex_29372_406">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_406_output_403_card" class="stoichiometry">
+        <label text="2"/>
+        <bbox x="4137.836376776255" y="726.3099407750714" w="10" h="16"/>
+      </glyph>
+      <start x="4119.246852367469" y="698.8500327234962"/>
+      <next x="4121.246852367469" y="736.4750327234958"/>
+      <end x="4159.756638901493" y="750.450358481811"/>
+    </arc>
+    <arc id="arc_321_input_320" class="consumption" source="entityVertex_179849_321" target="reactionVertex_177931.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="2655.121852367462" y="678.8500327234962"/>
+      <next x="2689.246852367462" y="630.4750327234959"/>
+      <end x="2689.246852367461" y="597.4333327234962"/>
+    </arc>
+    <arc id="arc_230_output_311" class="production" source="reactionVertex_5654647.2" target="entityVertex_29420_230">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1851.8718523674606" y="652.4750327234962"/>
+      <next x="1891.2468523674609" y="656.4750327234964"/>
+      <end x="1918.2318765307987" y="705.5727850206806"/>
+    </arc>
+    <arc id="arc_168_input_173" class="consumption" source="entityVertex_5654297_168" target="reactionVertex_5654628.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="893.8718523674606" y="202.4988963598598"/>
+      <next x="1001.246852367461" y="203.47503272349616"/>
+      <end x="1019.6218523674606" y="201.47503272349616"/>
+    </arc>
+    <arc id="arc_190_output_194" class="production" source="reactionVertex_5654634.2" target="entityVertex_29370_190">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_190_output_194_card" class="stoichiometry">
+        <label text="3"/>
+        <bbox x="969.47732413289" y="494.9526210627273" w="10" h="16"/>
+      </glyph>
+      <start x="942.8718523674606" y="470.47503272349616"/>
+      <next x="955.246852367461" y="469.4750327234963"/>
+      <end x="981.7584323988885" y="529.4142571423764"/>
+    </arc>
+    <arc id="arc_333_catalyst_354" class="catalysis" source="entityVertex_5654195_333" target="reactionVertex_5654705_354">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="3286.871852367462" y="272.38994608983273"/>
+      <next x="3419.2468523674625" y="267.47503272349604"/>
+      <next x="3459.2468523674634" y="445.47503272349667"/>
+      <end x="3460.475638195431" y="452.0285571393264"/>
+    </arc>
+    <arc id="arc_111_input_110" class="consumption" source="entityVertex_113592_111" target="reactionVertex_5654222.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <glyph id="arc_111_input_110_card" class="stoichiometry">
+        <label text="4"/>
+        <bbox x="101.54417556481896" y="332.7880088244597" w="10" h="16"/>
+      </glyph>
+      <start x="114.40573424449606" y="334.59554467825905"/>
+      <next x="88.24685236746073" y="388.4750327234962"/>
+      <end x="38.62185236746063" y="390.47503272349616"/>
+    </arc>
+    <arc id="arc_168_catalyst_173" class="catalysis" source="entityVertex_5654297_168" target="reactionVertex_5654628_173">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="883.1157259093384" y="181.31012029821375"/>
+      <next x="946.2468523674607" y="153.47503272349613"/>
+      <next x="1016.2468523674609" y="193.47503272349616"/>
+      <end x="1021.1585925483217" y="196.28174139827382"/>
+    </arc>
+    <arc id="arc_97_output_114" class="production" source="reactionVertex_5654148.2" target="entityVertex_5654146_97">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="-151.75314763253937" y="309.51670272349617"/>
+      <next x="-153.75314763253937" y="280.47503272349616"/>
+      <next x="-20.753147632539385" y="153.47503272349613"/>
+      <next x="477.246852367461" y="144.47503272349613"/>
+      <end x="511.50235147432466" y="344.86970249865044"/>
+    </arc>
+    <arc id="arc_212_input_211" class="consumption" source="entityVertex_162563_212" target="reactionVertex_5654633.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1980.3284531990614" y="510.85003272349616"/>
+      <next x="2026.2468523674606" y="285.4750327234955"/>
+      <end x="2052.288552367461" y="285.47503272349616"/>
+    </arc>
+    <arc id="arc_97_input_95" class="consumption" source="entityVertex_5654146_97" target="reactionVertex_5654224.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="452.65536426075715" y="377.48890313408083"/>
+      <next x="386.24685236746063" y="376.47503272349616"/>
+      <end x="298.28845236746065" y="378.47503272349616"/>
+    </arc>
+    <arc id="arc_229_input_667" class="consumption" source="entityVertex_29438_229" target="reactionVertex_8941628.1">
+      <extension>
+        <curveStyle>segments</curveStyle>
+      </extension>
+      <start x="1755.3216991427105" y="702.3627625606214"/>
+      <next x="1809.2468523674604" y="621.4750327234962"/>
+      <end x="1912.6218523674606" y="615.4750327234962"/>
+    </arc>
+    <arc id="nwtE_5b5cbe58-ac44-4954-875f-c3f300a07c6a" class="consumption" source="entityVertex_5654196_171" target="reactionVertex_5654416.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="1357.760399941273" y="335.20506834007745"/>
+      <end x="1608.2885523674609" y="357.47503272349616"/>
+    </arc>
+    <arc id="nwtE_343c9675-e080-4080-9122-7a630f707680" class="consumption" source="entityVertex_5654196_171" target="reactionVertex_5654633.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="1357.760399941273" y="322.70799573530337"/>
+      <end x="2052.288552367461" y="285.47503272349616"/>
+    </arc>
+    <arc id="nwtE_8e934b54-d1c3-4097-8caa-c4e1b9f4734c" class="consumption" source="entityVertex_5654303_175" target="reactionVertex_5654416.1">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="1342.5836001611565" y="226.4435534491784"/>
+      <end x="1608.2885523674609" y="357.47503272349616"/>
+    </arc>
+    <arc id="nwtE_e451bf1b-02e9-43c1-afe0-8cf40f323e21" class="stimulation" source="entityVertex_109783_231" target="nwtN_7a211576-608a-4c49-a693-901397bf834f">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2046.9993266059657" y="641.1000327234962"/>
+      <end x="2044.452903530495" y="812.1298413948427"/>
+    </arc>
+    <arc id="nwtE_28154a1d-0e84-4ebc-bfcd-00d2b255fcd2" class="production" source="nwtN_7a211576-608a-4c49-a693-901397bf834f.2" target="entityVertex_1268261_202">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2054.918386176534" y="822.8437807988897"/>
+      <end x="2066.1928497608023" y="979.7577038815159"/>
+    </arc>
+    <arc id="nwtE_8834ba69-82cb-4388-93dd-a98bf1bcaaae" class="stimulation" source="entityVertex_109783_231" target="nwtN_2d6d1565-c51b-4c56-8d3d-cf5954dd8088">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="2078.53626138155" y="639.0332498964915"/>
+      <end x="2398.825240666304" y="788.0560875104853"/>
+    </arc>
+    <arc id="nwtE_5e9fb2c6-f7c0-4c27-a06b-894334201b66" class="stimulation" source="entityVertex_179838_358" target="nwtN_4ca9906c-3dc1-4fa1-acbf-1650b122bea5">
+      <extension>
+        <curveStyle>bezier</curveStyle>
+      </extension>
+      <start x="3591.409521921821" y="387.8664167542827"/>
+      <end x="3694.7281054580753" y="312.5726974125423"/>
+    </arc>
+  </map>
+</sbgn>
