@@ -1,0 +1,80 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% I, the copyright holder of this work, release this work into the
+%% public domain. This applies worldwide. In some countries this may
+%% not be legally possible; if so: I grant anyone the right to use
+%% this work for any purpose, without any conditions, unless such
+%% conditions are required by law.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[
+  digital,
+  oneside,
+  nosansbold,
+  nocolorbold,
+  lof,
+  lot,
+]{fithesis4}
+
+\usepackage[resetfonts]{cmap}
+\usepackage[T1,T2A]{fontenc}
+\usepackage[
+  main=english,
+  english, german, czech, slovak
+]{babel}
+
+\thesissetup{
+    date        = \the\year/\the\month/\the\day,
+    university  = mu,
+    faculty     = fi,
+    type        = bc,
+    department  = Department of Machine Learning and Data Processing,
+    author      = Jan Rýznar,
+    gender      = m,
+    advisor     = {doc. RNDr. David Šafránek, Ph.D.},
+    title       = {Využití velkých jazykových modelů pro rozhodnutí částečně specifikovaných funkcí při konstrukci booleovských sítí z databáze Reactome},
+    TeXtitle    = {Využití velkých jazykových modelů pro rozhodnutí částečně specifikovaných funkcí při konstrukci booleovských sítí z databáze Reactome},
+    keywords    = {keyword1, keyword2, ...},
+    TeXkeywords = {keyword1, keyword2, \ldots},
+    abstract    = {%
+      Sem napiš abstrakt práce.
+    },
+    thanks      = {%
+      Sem napiš poděkování.
+    },
+    bib         = src.bib,
+    facultyLogo = fithesis-fi,
+}
+
+\usepackage{makeidx}
+\makeindex
+\usepackage{paralist}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amsfonts}
+\usepackage{url}
+\usepackage{listings}
+\lstset{
+  basicstyle      = \ttfamily,
+  identifierstyle = \color{black},
+  keywordstyle    = \color{blue},
+  stringstyle     = \color{teal},
+  commentstyle    = \itshape\color{magenta},
+  breaklines      = true,
+}
+\usepackage{floatrow}
+\floatsetup[table]{capposition=top}
+\usepackage[babel]{csquotes}
+
+\begin{document}
+
+\chapter*{Introduction}
+\markright{\textsc{Introduction}}
+\addcontentsline{toc}{chapter}{Introduction}
+
+\chapter{Název první kapitoly}
+
+\printbibliography[heading=bibintoc]
+
+\appendix
+
+\end{document}
