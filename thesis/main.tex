@@ -6,6 +6,8 @@
 %% conditions are required by law.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+%https://github.com/janry-mu/bac-thesis
+
 \documentclass[
   digital,
   oneside,
@@ -67,11 +69,19 @@
 
 \begin{document}
 
-\chapter*{Introduction}
-\markright{\textsc{Introduction}}
-\addcontentsline{toc}{chapter}{Introduction}
+\chapter{Introduction}
 
-\chapter{Název první kapitoly}
+\chapter{Results}
+
+\chapter{Discussion}
+
+\chapter{Methods}
+
+During manual editing of SBGN files for use in the thesis pipeline, two recurring structural problems were identified:
+\begin{enumerate}
+    \item Universal/placeholder nodes — Some maps contain a single node representing multiple distinct complexes or molecules (e.g. "Activated FGFR3:p-FRS" standing in for both p-FRS2 and p-FRS3 variants). These are resolved by deleting the placeholder node and connecting the actual specific nodes directly to the relevant processes.
+    \item Submaps — When a submap glyph is encountered, it is replaced by a standard process node, effectively flattening the hierarchical structure into the main map.
+\end{enumerate}
 
 \printbibliography[heading=bibintoc]
 
